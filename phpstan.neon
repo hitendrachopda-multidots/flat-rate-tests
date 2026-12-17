@@ -1,0 +1,12 @@
+parameters:
+    level: 0
+    paths:
+        - ./
+    excludePaths:
+        - vendor
+        - node_modules
+        - freemius
+        - admin/partials/afrsm-add-ons-page.php
+        - dotstore-analytics/freemius-sdk/Freemius.php
+    bootstrapFiles:
+        - vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php

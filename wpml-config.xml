@@ -1,0 +1,47 @@
+<wpml-config>
+<custom-types>
+<custom-type translate="1">wc_afrsm</custom-type>
+</custom-types>
+<custom-fields>
+    <custom-field action="copy">sm_status</custom-field>
+    <custom-field action="copy">ap_rule_status</custom-field>
+    <custom-field action="copy">sm_product_cost</custom-field>
+    <custom-field action="copy">sm_fee_chk_qty_price</custom-field>
+    <custom-field action="copy">sm_fee_per_qty</custom-field>
+    <custom-field action="copy">sm_extra_product_cost</custom-field>
+    <custom-field action="translate">sm_tooltip_desc</custom-field>
+    <custom-field action="copy">sm_select_taxable</custom-field>
+    <custom-field action="copy">sm_estimation_delivery</custom-field>
+    <custom-field action="copy">sm_start_date</custom-field>
+    <custom-field action="copy">sm_end_date</custom-field>
+    <custom-field action="copy">sm_time_from</custom-field>
+    <custom-field action="copy">sm_time_to</custom-field>
+    <custom-field action="copy">sm_select_day_of_week</custom-field>
+    <custom-field action="copy">sm_extra_cost</custom-field>
+    <custom-field action="copy">sm_extra_cost_calculation_type</custom-field>
+    <custom-field action="copy">sm_metabox</custom-field>
+    <custom-field action="copy">cost_rule_match</custom-field>
+    <custom-field action="copy">cost_on_product_status</custom-field>
+    <custom-field action="copy">cost_on_category_status</custom-field>
+    <custom-field action="copy">cost_on_total_cart_qty_status</custom-field>
+    <custom-field action="copy">cost_on_cart_line_items_status</custom-field>
+    <custom-field action="copy">cost_on_product_weight_status</custom-field>
+    <custom-field action="copy">cost_on_category_weight_status</custom-field>
+    <custom-field action="copy">cost_on_total_cart_weight_status</custom-field>
+    <custom-field action="copy">cost_on_total_cart_subtotal_status</custom-field>
+    <custom-field action="copy">cost_on_product_subtotal_status</custom-field>
+    <custom-field action="copy">cost_on_category_subtotal_status</custom-field>
+    <custom-field action="copy">cost_on_shipping_class_subtotal_status</custom-field>
+    <custom-field action="copy">sm_metabox_ap_product</custom-field>
+    <custom-field action="copy">sm_metabox_ap_category</custom-field>
+    <custom-field action="copy">sm_metabox_ap_total_cart_qty</custom-field>
+    <custom-field action="copy">sm_metabox_ap_cart_line_items</custom-field>
+    <custom-field action="copy">sm_metabox_ap_product_weight</custom-field>
+    <custom-field action="copy">sm_metabox_ap_category_weight</custom-field>
+    <custom-field action="copy">sm_metabox_ap_total_cart_weight</custom-field>
+    <custom-field action="copy">sm_metabox_ap_total_cart_subtotal</custom-field>
+    <custom-field action="copy">sm_metabox_ap_product_subtotal</custom-field>
+    <custom-field action="copy">sm_metabox_ap_category_subtotal</custom-field>
+    <custom-field action="copy">sm_metabox_ap_shipping_class_subtotal</custom-field>
+</custom-fields>
+</wpml-config>
