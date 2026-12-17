@@ -1,0 +1,454 @@
+/**
+ * Front view CSS file
+ */
+.woocommerce-shipping-methods .extra-flate-tool-tip,.woocommerce-shipping-methods .forceall-tooltip{
+    display: inline;
+    position: relative;
+}
+
+/* Add this attribute to the element that needs a tooltip */
+.woocommerce-shipping-methods [data-tooltip] {
+    position: relative;
+    z-index: 2;
+    cursor: pointer;
+}
+.shop_table.shop_table_responsive{overflow: visible !important;}
+/* Hide the tooltip content by default */
+.woocommerce-shipping-methods [data-tooltip]:before,
+.woocommerce-shipping-methods [data-tooltip]:after {
+    visibility: hidden;
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+    filter: "progid: DXImageTransform.Microsoft.Alpha(Opacity=0)";
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Position tooltip above the element */
+.woocommerce-shipping-methods [data-tooltip]:before {
+    position: absolute;
+    bottom: 130%;
+    right: -100%;
+    margin-bottom: 5px;
+    margin-left: -80px;
+    padding: 7px;
+    width: 300px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    background-color: #000;
+    background-color: hsla(0, 0%, 20%, 0.9);
+    color: #fff;
+    content: attr(data-tooltip);
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+/* Triangle hack to make tooltip look like a speech bubble */
+.woocommerce-shipping-methods [data-tooltip]:after {
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    margin-left: -5px;
+    width: 0;
+    border-top: 5px solid #000;
+    border-top: 5px solid hsla(0, 0%, 20%, 0.9);
+    border-right: 5px solid transparent;
+    border-left: 5px solid transparent;
+    content: " ";
+    font-size: 0;
+    line-height: 0;
+}
+
+/* Show tooltip content on hover */
+.woocommerce-shipping-methods [data-tooltip]:hover:before,
+.woocommerce-shipping-methods [data-tooltip]:hover:after {
+    visibility: visible;
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+    filter: "progid: DXImageTransform.Microsoft.Alpha(Opacity=100)";
+    opacity: 1;
+}
+.woocommerce-shipping-methods .extra-flate-tool-tip ,.woocommerce-shipping-methods .forceall-tooltip{
+    display: inline-block !important;
+    float: left;
+    margin-left: 5px;
+}
+.forceall_shipping_method{display: none;}
+#shipping_method li label{font-weight: 400;}
+
+
+.woocommerce-shipping-methods .forceall-tooltip {
+    position: relative;
+    display: inline-block;
+    /* border-bottom: 1px dotted black; */
+}
+
+.woocommerce-shipping-methods .forceall-tooltip .tooltiptext {
+    visibility: hidden;
+    position: absolute;
+    bottom: 150%;
+    left: 50%;
+    margin-bottom: 5px;
+    margin-left: -80px;
+    padding: 7px;
+    width: 300px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    background-color: #000;
+    background-color: hsla(0, 0%, 20%, 0.9);
+    color: #fff;
+    content: attr(data-tooltip);
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.woocommerce-shipping-methods .forceall-tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+.woocommerce-shipping-methods .extra-flate-tool-tip, .woocommerce-shipping-methods .forceall-tooltip{
+    float: none !important;
+}
+
+.extra-flate-subtitle {
+    background-color: hsla(0, 0%, 20%, 0.9);
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.2;
+    padding: 7px;
+    border-radius: 3px;
+    width: 100%;
+    position: relative;
+}
+.extra-flate-subtitle:before {
+    position: absolute;
+    bottom: 100%;
+    left: 15%;
+    margin-left: -5px;
+    width: 0;
+    border-top: 0px solid #000;
+    border-bottom: 5px solid hsla(0, 0%, 20%, 0.9);
+    border-right: 5px solid transparent;
+    border-left: 5px solid transparent;
+    content: " ";
+    font-size: 0;
+    line-height: 0;
+}
+
+/* CheckoutWC compatibility Start */
+.cfw-shipping-methods-list .extra-flate-subtitle {
+    margin-top: 10px;
+}
+/* CheckoutWC compatibility End */
+
+/* WoodMart Theme compatibility Start */
+body.theme-woodmart .extra-flate-tool-tip {margin-left: 7px;line-height: 16px;}
+body.theme-woodmart .wd-table-wrapper{overflow-x: inherit;}
+body.theme-woodmart #shipping_method li label {line-height: 20px;}
+
+body.theme-woodmart\/woodmart .extra-flate-tool-tip {margin-left: 7px;line-height: 16px;}
+body.theme-woodmart\/woodmart .wd-table-wrapper{overflow-x: inherit;}
+body.theme-woodmart\/woodmart #shipping_method li label {line-height: 20px;}
+/* WoodMart Theme compatibility End */
+
+@media screen and (max-width: 767px){
+    .extra-flate-subtitle {
+        width: 50%;
+        margin-left: 50%;
+    }
+    .extra-flate-subtitle:before {
+        left: 80%;
+    }
+}
+
+/**
+ * Block Checkout Tooltip Styles
+ */
+.wc-afrsm-help-tip {
+    display: inline-block;
+    font-size: 14px;
+    font-style: normal;
+    height: 16px;
+    line-height: 16px;
+    position: relative;
+    width: 16px;
+    margin-left: 5px;
+    top: -1px;
+}
+
+.wp-block-woocommerce-cart .wc-afrsm-help-tip,
+.wp-block-woocommerce-checkout .wc-afrsm-help-tip {
+    font-size: 20px;
+    margin-left: 0px;
+}
+
+.wp-block-woocommerce-cart .wc-afrsm-help-tip:after,
+.wp-block-woocommerce-checkout .wc-afrsm-help-tip:after {
+    font-family: Dashicons;
+    speak: never;
+    font-weight: 400;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    text-indent: 0;
+    position: absolute;
+    top: -2px;
+    left: 5px;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    content: "\f223";
+    cursor: help;
+}
+
+.wc-block-components-tooltip.wc-afrsm-help-tip {
+    display: flex;
+    align-self: center;
+}
+
+/* TipTip JS Styles for Block Checkout */
+#tiptip_holder {
+    display: none;
+    z-index: 8675309;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#tiptip_holder.tip_top {
+    padding-bottom: 5px;
+}
+
+#tiptip_holder.tip_top #tiptip_arrow_inner {
+    margin-top: -7px;
+    margin-left: -6px;
+    border-top-color: #333;
+}
+
+#tiptip_holder.tip_bottom {
+    padding-top: 5px;
+}
+
+#tiptip_holder.tip_bottom #tiptip_arrow_inner {
+    margin-top: -5px;
+    margin-left: -6px;
+    border-bottom-color: #333;
+}
+
+#tiptip_holder.tip_right {
+    padding-left: 5px;
+}
+
+#tiptip_holder.tip_right #tiptip_arrow_inner {
+    margin-top: -6px;
+    margin-left: -5px;
+    border-right-color: #333;
+}
+
+#tiptip_holder.tip_left {
+    padding-right: 0!important;
+    left: 8px!important;
+}
+
+#tiptip_holder.tip_left #tiptip_arrow_inner {
+    margin-top: -6px;
+    margin-left: -7px;
+    border-left-color: #333;
+}
+
+#tiptip_content,
+.chart-tooltip,
+.wc_error_tip {
+    color: #fff;
+    font-size: .8em;
+    max-width: 200px;
+    background: #333;
+    text-align: left;
+    border-radius: 3px;
+    padding: .618em 1em;
+    box-shadow: 0 1px 3px rgba(0,0,0,.2);
+}
+
+#tiptip_content code,
+.chart-tooltip code,
+.wc_error_tip code {
+    padding: 1px;
+    background: #888;
+}
+
+#tiptip_arrow,
+#tiptip_arrow_inner {
+    position: absolute;
+    border-color: transparent;
+    border-style: solid;
+    border-width: 6px;
+    height: 0;
+    width: 0;
+}
+
+/* Free shipping progress bar notice */
+.afrsm-free-shipping-notices,
+.wp-block-woocommerce-cart .afrsm-free-shipping-notices,
+.wp-block-woocommerce-checkout .afrsm-free-shipping-notices {
+    margin-bottom: 1.5em;
+}
+
+.afrsm-free-shipping-notices .afrsm-free-shipping-notice {
+    border-left: 4px solid #1e6f96;
+    padding: 1em 1.2em;
+    margin: 0 0 1em;
+    position: relative;
+    background-color: #2ea2cc;
+    color: #fff;
+    list-style: none outside;
+    width: auto;
+    word-wrap: break-word;
+}
+
+.afrsm-free-shipping-notices .afrsm-free-shipping-notice::before {
+    display: none;
+}
+
+.afrsm-free-shipping-notices .afrsm-free-shipping-notice .button.wc-forward {
+    float: right;
+    margin: 0 0 0 1em;
+    background: transparent;
+    color: #fff;
+    border: 0;
+    box-shadow: none;
+    text-decoration: none;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.afrsm-free-shipping-notices .afrsm-free-shipping-notice .button.wc-forward:hover {
+    color: #fff;
+    background: transparent;
+    text-decoration: underline;
+}
+
+.afrsm-free-shipping-notices .afrsm-free-shipping-notice .wc-info-notice {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    color: #fff;
+}
+
+.afrsm-free-shipping-notice-body {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.afrsm-free-shipping-notice-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    border-radius: 50%;
+    background: #fff;
+    color: #2ea2cc;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1;
+}
+.woocommerce-info.afrsm-free-shipping-notice{
+    padding: 1em 2em 1em 1em;
+}
+
+.woocommerce-info.afrsm-free-shipping-notice:before {
+    content: none !important;
+    display: none !important;
+    visibility: hidden !important;
+}
+
+.afrsm-free-shipping-notice-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.afrsm-free-shipping-notice-text {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.afrsm-free-shipping-notice-text strong {
+    color: #fff;
+}
+
+.afrsm-free-shipping-progress-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 400px;
+}
+
+.afrsm-free-shipping-progress-label {
+    font-size: 13px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.afrsm-free-shipping-progress-bar {
+    flex: 1;
+    height: 10px;
+    border: 1px solid #fff;
+    border-radius: 999px;
+    overflow: hidden;
+    background: transparent;
+}
+
+.afrsm-free-shipping-progress-fill {
+    display: block;
+    height: 100%;
+    background: #fff;
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
+@media screen and (max-width: 767px) {
+    .afrsm-free-shipping-notices .afrsm-free-shipping-notice .button.wc-forward {
+        float: none;
+        display: block;
+        margin: 0 0 10px;
+        text-align: right;
+    }
+
+    .afrsm-free-shipping-progress-wrap {
+        flex-wrap: wrap;
+        max-width: 100%;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .afrsm-free-shipping-progress-bar {
+        order: 3;
+        width: 100%;
+        flex: 1 1 100%;
+    }
+    .afrsm-free-shipping-progress-min {
+        order: 1;
+        flex: 0 1 auto;
+        text-align: left;
+    }
+
+    .afrsm-free-shipping-progress-max {
+        order: 2;
+        flex: 0 1 auto;
+        text-align: right;
+    }
+
+    .afrsm-free-shipping-progress-bar {
+        order: 3;
+        flex: 0 0 100%;
+        margin-top: 10px;
+    }
+}

@@ -1,0 +1,4151 @@
+# Copyright (C) 2026 theDotstore
+# This file is distributed under the GPL-3.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Flat Rate Shipping Method for WooCommerce 4.5.2\n"
+"Report-Msgid-Bugs-To: https://www.multidots.com/contact/\n"
+"POT-Creation-Date: 2026-11-03 13:09:46+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Sagar Jariwala <sagar.jariwala@multidots.com>\n"
+"Language-Team: Sagar Jariwala <sagar.jariwala@multidots.com>\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-Country: India\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_"
+"attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c;\n"
+"X-Poedit-Basepath: ../\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-Bookmarks: \n"
+"X-Textdomain-Support: yes\n"
+"X-Generator: grunt-wp-i18n 1.0.4\n"
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:600
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:728
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:833
+msgid "10"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:72
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:80
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:89
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:548
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:684
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:789
+msgid "Country"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:73
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:81
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:90
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:549
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:685
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:790
+msgid "State"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:74
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:82
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:91
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:550
+msgid "City"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:75
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:83
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:92
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:551
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:687
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:792
+msgid "Postcode"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:76
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:552
+#: admin/partials/afrsm-pro-shipping-zone-page.php:173
+msgid "Zone"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:84
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:93
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:688
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:793
+msgid "Zone 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:109
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:553
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:689
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:794
+msgid "Cart contains product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:110
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:554
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:690
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:795
+msgid "Cart contains variable product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:111
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:555
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:691
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:796
+msgid "Cart contains category's product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:112
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:556
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:692
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:797
+msgid "Cart contains tag's product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:118
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:123
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:129
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:557
+msgid "Cart contains SKU's product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:119
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:124
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:130
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:558
+msgid "Cart contains product's quantity"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:174
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:559
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:695
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:800
+msgid "User"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:180
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:184
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:189
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:560
+msgid "User Role"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:209
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:213
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:218
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:561
+msgid "Last order spent"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:234
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:562
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:698
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:803
+msgid "Cart Subtotal (Before Discount)"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:235
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:563
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:699
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:804
+msgid "Cart Subtotal (Ex. Taxes)"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:236
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:566
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:702
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:807
+msgid "Quantity"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:237
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:568
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:704
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:809
+msgid "Width"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:238
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:569
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:705
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:810
+msgid "Height"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:239
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:570
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:706
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:811
+msgid "Length"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:240
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:571
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:707
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:812
+msgid "Volume"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:246
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:255
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:265
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:564
+msgid "Cart Subtotal (After Discount)"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:247
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:256
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:266
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:565
+msgid "Cart Subtotal (Product Specific)"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:248
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:257
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:267
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:572
+msgid "Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:249
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:258
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:268
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:573
+msgid "Coupon"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:250
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:259
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:269
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:574
+#: admin/partials/afrsm-pro-add-new-page.php:4688
+#: admin/partials/afrsm-pro-add-new-page.php:4874
+#: admin/partials/afrsm-pro-add-new-page.php:5061
+msgid "Shipping Class"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:251
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:260
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:270
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:567
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:606
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:703
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:808
+#: admin/partials/afrsm-pro-add-new-page.php:5376
+#: admin/partials/afrsm-pro-add-new-page.php:5420
+#: admin/partials/afrsm-pro-add-new-page.php:5458
+msgid "Cart Line Items"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:290
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:294
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:299
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:624
+msgid "Payment Method"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:339
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:578
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:712
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:817
+#: admin/partials/afrsm-pro-add-new-page.php:537
+#: admin/partials/afrsm-pro-add-new-page.php:545
+msgid "Equal to ( = )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:340
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:579
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:713
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:818
+#: admin/partials/afrsm-pro-add-new-page.php:542
+#: admin/partials/afrsm-pro-add-new-page.php:546
+msgid "Not Equal to ( != )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:350
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:580
+msgid "Only Equal to ( == )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:368
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:581
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:714
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:819
+#: admin/partials/afrsm-pro-add-new-page.php:538
+msgid "Less or Equal to ( <= )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:369
+#: admin/partials/afrsm-pro-add-new-page.php:539
+msgid "Less than ( < )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:370
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:583
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:716
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:821
+#: admin/partials/afrsm-pro-add-new-page.php:540
+msgid "Greater or Equal to ( >= )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:371
+#: admin/partials/afrsm-pro-add-new-page.php:541
+msgid "Greater than ( > )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:390
+#: admin/partials/afrsm-pro-add-new-page.php:2434
+msgid "Cost on Product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:391
+#: admin/partials/afrsm-pro-add-new-page.php:2606
+#: admin/partials/afrsm-pro-add-new-page.php:2614
+msgid "Cost on Product Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:392
+#: admin/partials/afrsm-pro-add-new-page.php:2792
+#: admin/partials/afrsm-pro-add-new-page.php:2798
+msgid "Cost on Product Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:393
+#: admin/partials/afrsm-pro-add-new-page.php:2969
+#: admin/partials/afrsm-pro-add-new-page.php:2979
+msgid "Cost on Category"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:394
+#: admin/partials/afrsm-pro-add-new-page.php:3153
+#: admin/partials/afrsm-pro-add-new-page.php:3161
+msgid "Cost on Category Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:395
+#: admin/partials/afrsm-pro-add-new-page.php:3340
+#: admin/partials/afrsm-pro-add-new-page.php:3351
+msgid "Cost on Category Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:396
+#: admin/partials/afrsm-pro-add-new-page.php:3525
+#: admin/partials/afrsm-pro-add-new-page.php:3535
+msgid "Cost on Tag"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:397
+#: admin/partials/afrsm-pro-add-new-page.php:3707
+#: admin/partials/afrsm-pro-add-new-page.php:3717
+msgid "Cost on Tag Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:398
+#: admin/partials/afrsm-pro-add-new-page.php:3889
+#: admin/partials/afrsm-pro-add-new-page.php:3900
+msgid "Cost on Tag Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:399
+#: admin/partials/afrsm-pro-add-new-page.php:4074
+#: admin/partials/afrsm-pro-add-new-page.php:4082
+msgid "Cost on Total Cart Qty"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:400
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:410
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:431
+#: admin/partials/afrsm-pro-add-new-page.php:4265
+#: admin/partials/afrsm-pro-add-new-page.php:4273
+msgid "Cost on Total Cart Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:401
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:411
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:432
+#: admin/partials/afrsm-pro-add-new-page.php:4445
+#: admin/partials/afrsm-pro-add-new-page.php:4453
+msgid "Cost on Total Cart Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:402
+#: admin/partials/afrsm-pro-add-new-page.php:4635
+#: admin/partials/afrsm-pro-add-new-page.php:4645
+msgid "Cost on Shipping Class"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:403
+#: admin/partials/afrsm-pro-add-new-page.php:4830
+msgid "Cost on Shipping Class Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:404
+#: admin/partials/afrsm-pro-add-new-page.php:4820
+#: admin/partials/afrsm-pro-add-new-page.php:5007
+#: admin/partials/afrsm-pro-add-new-page.php:5017
+msgid "Cost on Shipping Class Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:405
+msgid "Cost on Product Attribute"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:406
+#: admin/partials/afrsm-pro-add-new-page.php:5372
+#: admin/partials/afrsm-pro-add-new-page.php:5380
+msgid "Cost on Cart Line Items"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:412
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:433
+msgid "Cost on Product 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:413
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:434
+msgid "Cost on Product Subtotal 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:414
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:435
+msgid "Cost on Product Weight 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:415
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:436
+msgid "Cost on Category 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:416
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:437
+msgid "Cost on Category Subtotal 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:417
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:438
+msgid "Cost on Category Weight 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:418
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:439
+msgid "Cost on Tag 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:419
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:440
+msgid "Cost on Tag Subtotal 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:420
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:441
+msgid "Cost on Tag Weight 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:421
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:442
+msgid "Cost on Total Cart Qty 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:422
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:443
+msgid "Cost on Shipping Class 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:423
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:444
+msgid "Cost on Shipping Class Weight 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:424
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:445
+msgid "Cost on Shipping Class Subtotal 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:425
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:446
+msgid "Cost on Product Attribute 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:426
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:447
+msgid "Cost on Cart Line Items 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:463
+msgid "Cart Quantity"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:464
+msgid "Product Quantity"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:465
+msgid "Cart Items"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:575
+msgid "Min quantity"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:576
+msgid "Max quantity"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:577
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:760
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:865
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:52
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:71
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:90
+msgid "Amount"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:582
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:715
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:820
+msgid "Less then ( < )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:584
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:717
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:822
+msgid "Greater then ( > )"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:585
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:718
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:823
+msgid "Please enter 3 or more characters"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:586
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:719
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:824
+msgid "Select a Country"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:587
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:720
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:825
+msgid "Select a State"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:588
+#: admin/partials/form-add-shipping-zone.php:115
+#: admin/partials/form-edit-shipping-zone.php:182
+msgid ""
+"City 1\n"
+"City 2"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:589
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:721
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:826
+#: admin/partials/form-add-shipping-zone.php:146
+#: admin/partials/form-edit-shipping-zone.php:224
+msgid ""
+"Postcode 1\n"
+"Postcode 2"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:590
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:722
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:827
+msgid "Select a zone"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:591
+msgid "Select a Product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:592
+msgid "Select a Category"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:593
+msgid "Select a Tag"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:594
+msgid "Select a SKU"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:595
+msgid "Select Product Attribute"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:596
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:726
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:831
+msgid "Select a user"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:597
+msgid "Select a user role"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:598
+msgid "Select a coupon"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:599
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:727
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:832
+msgid "0.00"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:601
+msgid "Select a Shipping Class"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:602
+msgid "Select a payment gateway"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:603
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:729
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:834
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:515
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:637
+#: admin/list-tables/class-wc-shipping-zones-table.php:57
+#: admin/list-tables/class-wc-shipping-zones-table.php:246
+msgid "Delete"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:604
+msgid "Clone"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:605
+#: admin/partials/afrsm-pro-add-new-page.php:4169
+msgid "Cart Qty"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:607
+#: admin/partials/afrsm-pro-add-new-page.php:5424
+msgid "Min Line Items"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:608
+#: admin/partials/afrsm-pro-add-new-page.php:5428
+msgid "Max Line Items"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:609
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:744
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:849
+#: admin/partials/afrsm-pro-add-new-page.php:4360
+msgid "Cart Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:610
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:745
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:850
+#: admin/partials/afrsm-pro-add-new-page.php:4878
+msgid "Min Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:611
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:746
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:851
+#: admin/partials/afrsm-pro-add-new-page.php:4325
+#: admin/partials/afrsm-pro-add-new-page.php:4882
+msgid "Max Weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:612
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:747
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:852
+#: admin/partials/afrsm-pro-add-new-page.php:4542
+msgid "Cart Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:613
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:748
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:853
+msgid "Min Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:614
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:749
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:854
+#: admin/partials/afrsm-pro-add-new-page.php:2666
+#: admin/partials/afrsm-pro-add-new-page.php:3212
+#: admin/partials/afrsm-pro-add-new-page.php:4506
+msgid "Max Subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:615
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:730
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:835
+msgid "Please enter"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:616
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:731
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:836
+msgid "or more characters"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:617
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:732
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:837
+msgid "Location Specific"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:618
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:733
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:838
+msgid "Product Specific"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:619
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:734
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:839
+msgid "User Specific"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:620
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:735
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:840
+msgid "Order History"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:621
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:736
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:841
+msgid "Cart Specific"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:622
+msgid "Attribute Specific"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:623
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:737
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:842
+msgid "Checkout Specific"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:625
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:750
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:855
+msgid "Max qty should greater then min qty"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:626
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:751
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:856
+msgid "Max weight should greater then min weight"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:627
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:752
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:857
+msgid "Max subtotal should greater then min subtotal"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:628
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:753
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:858
+msgid "Shipping method order saved successfully"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:629
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:754
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:859
+msgid "Your settings successfully saved."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:630
+msgid "Note:"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:630
+msgid ""
+"If entered price is more than total shipping price, the message looks like: "
+"Shipping Method Name: Currency Symbol like($) -60.00 Price. If the shipping "
+"minus price is more than the total price, the total price will be set to "
+"zero (0)."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:631
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:756
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:861
+msgid ""
+"Please disable Advance Pricing Rule if you dont need because you have not "
+"created rule there."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:632
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:757
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:862
+msgid ""
+"You need to select product specific option in Shipping Method Rules for "
+"product based option"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:633
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:758
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:863
+msgid ""
+"If you active Apply Per Quantity option then Advance Pricing Rule will be "
+"disable and not working."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:634
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:759
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:864
+msgid "Please fill some required field in advance pricing rule section"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:636
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:738
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:843
+#: admin/partials/afrsm-general-setting-page.php:84
+#: admin/partials/afrsm-general-setting-page.php:170
+#: admin/partials/afrsm-pro-add-new-page.php:2053
+#: admin/partials/afrsm-pro-add-new-page.php:2068
+#: admin/partials/afrsm-pro-add-new-page.php:2080
+#: admin/partials/afrsm-pro-add-new-page.php:2092
+#: admin/partials/afrsm-pro-add-new-page.php:2108
+#: admin/partials/afrsm-pro-add-new-page.php:2127
+#: admin/partials/afrsm-pro-add-new-page.php:2136
+#: admin/partials/afrsm-pro-add-new-page.php:2159
+#: admin/partials/afrsm-pro-add-new-page.php:2175
+#: admin/partials/afrsm-pro-add-new-page.php:2561
+#: admin/partials/afrsm-pro-add-new-page.php:2746
+#: admin/partials/afrsm-pro-add-new-page.php:2923
+#: admin/partials/afrsm-pro-add-new-page.php:3107
+#: admin/partials/afrsm-pro-add-new-page.php:3293
+#: admin/partials/afrsm-pro-add-new-page.php:3478
+#: admin/partials/afrsm-pro-add-new-page.php:3663
+#: admin/partials/afrsm-pro-add-new-page.php:3845
+#: admin/partials/afrsm-pro-add-new-page.php:4027
+#: admin/partials/afrsm-pro-add-new-page.php:4204
+#: admin/partials/afrsm-pro-add-new-page.php:4393
+#: admin/partials/afrsm-pro-add-new-page.php:4579
+#: admin/partials/afrsm-pro-add-new-page.php:4774
+#: admin/partials/afrsm-pro-add-new-page.php:4960
+#: admin/partials/afrsm-pro-add-new-page.php:5147
+#: admin/partials/afrsm-pro-add-new-page.php:5329
+#: admin/partials/afrsm-pro-add-new-page.php:5493
+#. translators: 1: Bold "Note:" label. 2: The message about the new plugin.
+msgid "Note: "
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:637
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:739
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:844
+#: admin/partials/afrsm-pro-add-new-page.php:2056
+#: admin/partials/afrsm-pro-add-new-page.php:2074
+#: admin/partials/afrsm-pro-add-new-page.php:2086
+#: admin/partials/afrsm-pro-add-new-page.php:2098
+#: admin/partials/afrsm-pro-add-new-page.php:2111
+#: admin/partials/afrsm-pro-add-new-page.php:2130
+#: admin/partials/afrsm-pro-add-new-page.php:2139
+#: admin/partials/afrsm-pro-add-new-page.php:2165
+#: admin/partials/afrsm-pro-add-new-page.php:2178
+msgid "Click Here"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:638
+msgid ""
+"Please make sure that when you add rules in Advanced Pricing > Cost per "
+"weight Section, then this rule should be satisfy,\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\totherwise it may be not apply proper "
+"shipping charges. For more detail please view\n"
+"                                                                        our "
+"documentation at "
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:641
+msgid ""
+"Please make sure that when you add rules in Advanced Pricing > Cost per "
+"product Section, then this rule should be satisfy,\n"
+"\t\t\t\t\t\t\t                                            otherwise it may "
+"be not apply proper shipping charges. For more detail please view\n"
+"                                                                        our "
+"documentation at "
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:644
+msgid ""
+"Please make sure that when you add rules in Advanced Pricing > Cost per "
+"category Section , then this rule should be satisfy,\n"
+"\t\t\t\t\t\t\t                                            otherwise it may "
+"be not apply proper shipping charges. For more detail please view\n"
+"                                                                        our "
+"documentation at "
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:647
+#: admin/partials/afrsm-pro-add-new-page.php:2109
+#: admin/partials/afrsm-pro-add-new-page.php:2137
+msgid ""
+"This rule will only work if you have selected any one Product Specific "
+"option. "
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:648
+#: admin/partials/afrsm-pro-add-new-page.php:2128
+msgid ""
+"After discount. In this case, subtotal amount is $25 – $10(Discount price) "
+"= $15, without discount $25 "
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:649
+msgid "This rule will work for all payment method in WooCommerce setting "
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:655
+#: admin/partials/afrsm-pro-add-new-page.php:2054
+msgid "Make sure enter each city name in one line."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:659
+msgid "Select products here"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:686
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:791
+msgid "City 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:693
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:798
+msgid "Cart contains SKU's product 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:694
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:799
+msgid "Cart contains product's quantity 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:696
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:801
+msgid "User Role 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:697
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:802
+msgid "Last order spent 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:700
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:805
+msgid "Cart Subtotal (After Discount) 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:701
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:806
+msgid "Cart Subtotal (Product Specific) 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:708
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:813
+msgid "Weight 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:709
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:814
+msgid "Coupon 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:710
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:815
+msgid "Shipping Class 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:711
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:816
+msgid "Payment Method 🔒"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:723
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:828
+msgid "Select Product"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:724
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:829
+#: admin/partials/afrsm-pro-add-new-page.php:3344
+msgid "Select Category"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:725
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:830
+#: admin/partials/afrsm-pro-add-new-page.php:3893
+msgid "Select Tag"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:755
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:860
+msgid ""
+"<p><b style=\"color: red;\">Note: </b>If entered price is more than total "
+"shipping price than Message looks like: <b>Shipping Method Name: Curreny "
+"Symbole like($) -60.00 Price </b> and if shipping minus price is more than "
+"total price than it will set Total Price to Zero(0).</p>"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:920
+msgid "Dotstore Plugins"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:1040
+msgid "List Per Page"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:1193
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:1194
+msgid "Advance Shipping Method"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:1201
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:1202
+msgid "Advance Shipping Zone"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:6013
+msgid "No data found for sorting"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:6057
+msgid "Shipping methods sorting has been updated."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:7151
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:7152
+msgid "Guest"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:8447
+msgid "Error saving shipping method."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:8484
+#. translators: %1$s is the link to the review page
+msgid ""
+"<strong>We need your support</strong> to keep updating and improving the "
+"plugin. Please <a href=\"%1$s\" target=\"_blank\">help us by leaving a good "
+"review</a> :) Thanks!"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:8513
+msgid "No post to duplicate has been supplied!"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:8594
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:8629
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:8652
+msgid "Something went wrong"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:8627
+msgid "Shipping status changed successfully."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:9669
+#. translators: %s is the file type
+msgid "Please upload a %s file to import"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:9678
+#. translators: %s is the file type
+msgid "Please upload a valid %s file"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10215
+msgid "Please upload a valid .json file"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10219
+msgid "Please upload a file to import"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10332
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10354
+msgid "Manage Rules"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10337
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10359
+#: includes/class-advanced-flat-rate-shipping-for-woocommerce.php:370
+msgid "Settings"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10342
+msgid "License"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10347
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10364
+msgid "Add-Ons"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10369
+msgid "Get Premium"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10509
+#: admin/partials/afrsm-general-setting-page.php:21
+msgid "General Settings"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10514
+msgid "Manage Zones"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10519
+#: admin/partials/form-add-shipping-zone.php:16
+msgid "Add Shipping Zone"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10526
+msgid "Import / Export"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10742
+msgid "shipping"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10752
+#. translators: 1: shipping method name 2: amount left for free shipping
+msgid "Get free %1$s if you order %2$s more!"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:10821
+msgid "Continue Shopping"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11032
+msgid "Shipping rule has been created."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11034
+msgid "Shipping rule has been updated."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11036
+msgid "Shipping rule has been deleted."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11038
+msgid "Shipping rule has been duplicated."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11040
+msgid "Shipping rule has been disabled."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11042
+msgid "Shipping rule has been enabled."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11045
+msgid "There was an error with saving data."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11047
+msgid "There was an error with security check."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11165
+msgid "Permission denied."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11174
+msgid "Shipping Rule"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11189
+msgid "Could not create rule."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11220
+msgid "Rule created."
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:11407
+msgid ""
+"Usage limit reached: 10 shipping rules created. Upgrade to unlock unlimited "
+"access."
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:40
+msgid "Title"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:51
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:62
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:81
+msgid "Shipping Name"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:53
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:72
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:91
+msgid "Taxable"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:54
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:73
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:92
+#: admin/partials/afrsm-pro-add-new-page.php:568
+msgid "Status"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:55
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:74
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:93
+msgid "Date"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:375
+msgid "No shipping rule found."
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:514
+#: admin/list-tables/class-wc-shipping-zones-table.php:54
+msgid "Edit"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:516
+msgid "Duplicate"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:532
+msgid "null"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:554
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:557
+msgid "no"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:569
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:618
+#: admin/list-tables/class-wc-shipping-zones-table.php:86
+msgid "Everywhere"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:635
+#: admin/list-tables/class-wc-shipping-zones-table.php:244
+msgid "Disable"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:636
+#: admin/list-tables/class-wc-shipping-zones-table.php:245
+#: admin/partials/form-edit-shipping-zone.php:90
+msgid "Enable"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:811
+msgid "Shipping title"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:109
+#: admin/list-tables/class-wc-shipping-zones-table.php:131
+#. translators: %s is the number of additional locations
+#. translators: %s is the number of additional postcodes
+msgid "and %s others"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:177
+#. translators: %s is the name of the country or state
+msgid "Within %s:"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:183
+msgid "Countries"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:185
+msgid "Countries and states"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:187
+#: admin/partials/form-add-shipping-zone.php:143
+#: admin/partials/form-edit-shipping-zone.php:220
+msgid "Postcodes"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:189
+#: admin/partials/form-edit-shipping-zone.php:179
+msgid "Cities"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:232
+msgid "ID"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:233
+#: admin/partials/form-add-shipping-zone.php:22
+#: admin/partials/form-edit-shipping-zone.php:80
+msgid "Name"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:234
+msgid "Type"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:235
+msgid "Enabled"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:279
+msgid "Shipping zones deleted"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:292
+msgid "Shipping zones enabled"
+msgstr ""
+
+#: admin/list-tables/class-wc-shipping-zones-table.php:305
+msgid "Shipping zones disabled"
+msgstr ""
+
+#: admin/partials/afrsm-add-ons-page.php:30
+msgid "Add Ons for"
+msgstr ""
+
+#: admin/partials/afrsm-add-ons-page.php:335
+msgid "🎥 Video Guide: "
+msgstr ""
+
+#: admin/partials/afrsm-add-ons-page.php:336
+msgid "How to setup WC Addon and Flat Rate Shipping plugin?"
+msgstr ""
+
+#: admin/partials/afrsm-forceall-shipping-method.php:23
+#: admin/partials/afrsm-forceall-shipping-method.php:59
+msgid "Advanced Flat Rate Shipping (Force All Shipping Methods)"
+msgstr ""
+
+#: admin/partials/afrsm-forceall-shipping-method.php:24
+msgid ""
+"You can configure this special shipping option from Advanced Flat Rate "
+"Shipping Method settings."
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:29
+#: admin/partials/afrsm-general-setting-page.php:44
+#: admin/partials/afrsm-general-setting-page.php:62
+msgid "Show type of shipping method"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:32
+#: admin/partials/afrsm-general-setting-page.php:49
+#: admin/partials/afrsm-general-setting-page.php:67
+msgid "Allow customer to choose"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:33
+msgid "Apply Highest"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:34
+msgid "Apply Lowest"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:35
+msgid "Force all shipping methods"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:50
+#: admin/partials/afrsm-general-setting-page.php:68
+msgid "Apply Highest 🔒"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:51
+#: admin/partials/afrsm-general-setting-page.php:69
+msgid "Apply Lowest 🔒"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:52
+#: admin/partials/afrsm-general-setting-page.php:70
+msgid "Force all shipping methods 🔒"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:78
+msgid "Shipping Display Mode"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:87
+#. translators: 1: Link to the "Shipping Method Display Style" plugin.
+msgid ""
+"This feature is now part of our dedicated plugin %1$s for enhanced "
+"flexibility and control. Install it to continue using the option."
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:100
+msgid "Display shipping method"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:104
+msgid "Combine WooCommerce Default and Our Plugin Shipping Methods"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:105
+msgid "Combine our Plugin-Specific Shipping Methods Only"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:106
+msgid "Combine All Shipping Methods"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:111
+msgid "Forceall Label"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:118
+#: admin/partials/afrsm-general-setting-page.php:132
+#: admin/partials/afrsm-general-setting-page.php:145
+msgid "Hide other shipping method when free shipping is available"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:156
+msgid "Want to force customers to select a shipping method?"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:166
+msgid "Number of shipping methods per page"
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:171
+msgid "This setting has been moved to \"Screen Options\" on listing page."
+msgstr ""
+
+#: admin/partials/afrsm-general-setting-page.php:181
+msgid "Save Master Settings"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:14
+msgid "No data found for import/export."
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:16
+msgid "Import successfully"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:30
+msgid "Step 1 - Import &amp; Export Shipping Zone"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:35
+msgid "Export Zone"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:40
+#: admin/partials/afrsm-import-export-setting.php:95
+msgid "Export"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:41
+msgid ""
+"Export the zone settings for this site as a .json file. This allows you to "
+"easily import the configuration into another site."
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:52
+msgid "Import Zone"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:66
+#: admin/partials/afrsm-import-export-setting.php:131
+msgid "Import"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:67
+msgid ""
+"Import the zone settings from a .json file. This file can be obtained by "
+"exporting the settings on another site using the form above."
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:77
+msgid "Step 2 - Import &amp; Export Shipping Method"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:82
+msgid "Export Shipping Settings"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:88
+#: admin/partials/afrsm-import-export-setting.php:113
+msgid "JSON"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:93
+#: admin/partials/afrsm-import-export-setting.php:118
+msgid "CSV"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:96
+msgid ""
+"Export the shipping method settings for this site as a .json file. This "
+"allows you to easily import the configuration into another site. Please "
+"make sure simple product and variation products slugs must be unique."
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:107
+msgid "Import Shipping Settings"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:121
+msgid "No file selected"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:122
+msgid "Choose"
+msgstr ""
+
+#: admin/partials/afrsm-import-export-setting.php:132
+msgid ""
+"Import the shipping method settings from a .json file. This file can be "
+"obtained by exporting the settings on another site using the form above."
+msgstr ""
+
+#: admin/partials/afrsm-init-shipping-methods.php:26
+#: admin/partials/afrsm-init-shipping-methods.php:28
+msgid "Advanced Flat Rate Shipping"
+msgstr ""
+
+#: admin/partials/afrsm-init-shipping-methods.php:800
+msgid "Forceall"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:28
+#: admin/partials/ds-setup-wizard-config.php:136
+msgid "Choose a template"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:29
+msgid "Select a pre-configured option to get started"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:30
+msgid "Settings auto-filled from your template. Adjust as needed."
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:31
+msgid "Activate and test"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:32
+msgid "Review before activation"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:33
+msgid "Activate Rule"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:34
+msgid "Your first rule has been successfully published!"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:35
+#: admin/partials/ds-setup-wizard-config.php:143
+msgid "Create Another Rule"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:37
+msgid "Go to List"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:39
+msgid "Activate License"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:39
+msgid "Activate Plugin"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:51
+msgid "Choose Template"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:53
+#: admin/partials/afrsm-plugin-setup-wizard.php:184
+msgid "Configure Settings"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:55
+msgid "Preview & Activate"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:63
+msgid "Choose Path"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:77
+msgid "Create your first"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:77
+msgid "shipping rule"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:77
+msgid "fast"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:78
+msgid ""
+"Set up intelligent shipping rules in seconds and start optimizing your "
+"revenue"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:83
+msgid "Readymade template"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:84
+msgid "Use pre-configured shipping rules for quick setup."
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:86
+msgid "3 proven templates"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:87
+msgid "Industry best practices"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:88
+msgid "Fully customizable"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:94
+msgid "Create from Scratch"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:95
+msgid "Create a shipping rule from scratch for complete control."
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:97
+msgid "Complete flexibility"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:98
+msgid "Step-by-step guidance"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:99
+msgid "Advanced conditions"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:105
+#: admin/partials/header/plugin-header.php:93
+msgid "Getting Started"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:126
+msgid ""
+"You have already activated. Continue to choose a template and create your "
+"first shipping rule."
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:127
+msgid "Continue to Choose Template"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:133
+msgid "You have already activated. You can go to the shipping method list."
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:134
+#: admin/partials/ds-setup-wizard-config.php:145
+msgid "Go to Shipping Method List"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:170
+msgid "Continue"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:248
+msgid "Check Preview & Activate"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:279
+msgid "Congratulations!"
+msgstr ""
+
+#: admin/partials/afrsm-plugin-setup-wizard.php:283
+msgid "Live & Active"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:532
+#: admin/partials/form-edit-shipping-zone.php:241
+msgid "Save changes"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:555
+msgid "Shipping Method Configuration"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:569
+msgid "This method will be visible to customers only if it is enabled."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:588
+msgid "Shipping Title"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:590
+msgid "This will display only for admin purpose"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:606
+msgid "Shipping Method Name"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:608
+msgid ""
+"This name will be visible to the customer at the time of checkout. This "
+"should convey the purpose of the charges you are applying to the order."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:622
+msgid "Shipping Charge"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:624
+msgid "You can add a fixed/percentage fee based on the selection above."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:640
+msgid "Apply Per Additional Unit"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:641
+msgid ""
+"This will charge incrementally based on each extra count or quantity beyond "
+"the base amount."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:646
+msgid "Note : "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:647
+msgid ""
+"If you active this option then Advance Pricing Rule will be disable and not "
+"working."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:656
+msgid "Calculate Based On"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:658
+msgid ""
+"Cart based will apply to the total product's quantity in the cart and "
+"Product based will apply to the specific product's quantity in the cart."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:679
+#. translators: %s: WooCommerce currency symbol
+msgid "Fee Per Additional Unit (%s)"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:683
+msgid ""
+"You can add shipping amount here to be charged for each additional quantity "
+"or items."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:694
+msgid ""
+"When customer select this shipping method the amount will be added to the "
+"cart subtotal. You can enter fixed amount or make it dynamic using below "
+"parameters:"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:697
+msgid ""
+"&nbsp;&nbsp;&nbsp;<span>[qty]</span> - total number of items in cart<br/>\n"
+"                                        &nbsp;&nbsp;&nbsp;<span>[cost]</"
+"span> - cost of items<br/>\n"
+"                                        &nbsp;&nbsp;&nbsp;<span>[fee "
+"percent=10 min_fee=20]</span> - Percentage based fee<br/>\n"
+"                                        &nbsp;&nbsp;&nbsp;<span>[fee "
+"percent=10 max_fee=20]</span> - Percentage based fee<br/><br/>\n"
+"                                        Below are some examples:<br/>\n"
+"                                        &nbsp;&nbsp;&nbsp;<strong>i.</"
+"strong> 10.00 -> To add flat 10.00 shipping charge.<br/>\n"
+"                                        &nbsp;&nbsp;&nbsp;<strong>ii.</"
+"strong> 10.00 * <span>[qty]</span> - To charge 10.00 per quantity in the "
+"cart. It will be 50.00 if the cart has 5 quantity.<br/>\n"
+"                                        &nbsp;&nbsp;&nbsp;<strong>iii.</"
+"strong> <span>[fee percent=10 min_fee=20]</span> - This means charge 10 "
+"percent of cart subtotal, minimum 20 charge will be applicable.<br/>\n"
+"                                        &nbsp;&nbsp;&nbsp;<strong>iv.</"
+"strong> <span>[fee percent=10 max_fee=20]</span> - This means charge 10 "
+"percent of cart subtotal greater than max_fee then maximum 20 charge will "
+"be applicable.<br/><br/>\n"
+"                                        <span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"                                        <a "
+"href=\"https://docs.thedotstore.com/article/101-shipping-fee-configuration-"
+"form\" target=\"_blank\">View Documentation</a>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:715
+msgid "Advance settings"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:727
+#: admin/partials/afrsm-pro-add-new-page.php:857
+#: admin/partials/afrsm-pro-add-new-page.php:994
+msgid "Estimated Delivery Time"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:728
+#: admin/partials/afrsm-pro-add-new-page.php:859
+#: admin/partials/afrsm-pro-add-new-page.php:996
+msgid ""
+"With this feature, you can specify approximately days or time to deliver "
+"the order to the customers. It will increase your conversion ratio. (Not "
+"for forceall shipping method)"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:742
+#: admin/partials/afrsm-pro-add-new-page.php:874
+#: admin/partials/afrsm-pro-add-new-page.php:1011
+msgid "Start Date"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:744
+#: admin/partials/afrsm-pro-add-new-page.php:877
+msgid ""
+"Select start date on which date shipping method will enable on the website.\n"
+"\t\t\t\t\t\t\t\t\t\t\t&nbsp;&nbsp;&nbsp;<span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<a "
+"href=\"https://docs.thedotstore.com/article/300-how-to-add-start-date-and-"
+"end-data\" target=\"_blank\">View Documentation</a><br/>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:765
+#: admin/partials/afrsm-pro-add-new-page.php:898
+#: admin/partials/afrsm-pro-add-new-page.php:1035
+msgid "End Date"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:767
+#: admin/partials/afrsm-pro-add-new-page.php:901
+msgid ""
+"Select end date on which date shipping method will disable on the website.\n"
+"\t\t\t\t\t\t\t\t\t\t\t&nbsp;&nbsp;&nbsp;<span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<a "
+"href=\"https://docs.thedotstore.com/article/300-how-to-add-start-date-and-"
+"end-data\" target=\"_blank\">View Documentation</a><br/>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:788
+#: admin/partials/afrsm-pro-add-new-page.php:922
+#: admin/partials/afrsm-pro-add-new-page.php:1059
+msgid "Days of the Week"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:791
+#: admin/partials/afrsm-pro-add-new-page.php:926
+#: admin/partials/afrsm-pro-add-new-page.php:1063
+msgid ""
+"Select days on which day shipping method will enable on the website. This "
+"rule match with current day which is set by wordpress"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:793
+#: admin/partials/afrsm-pro-add-new-page.php:834
+#: admin/partials/afrsm-pro-add-new-page.php:928
+#: admin/partials/afrsm-pro-add-new-page.php:970
+#: admin/partials/afrsm-pro-add-new-page.php:1065
+#: admin/partials/afrsm-pro-add-new-page.php:1107
+msgid "Timezone"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:802
+#: admin/partials/afrsm-pro-add-new-page.php:937
+#: admin/partials/afrsm-pro-add-new-page.php:1074
+msgid "Sunday"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:803
+#: admin/partials/afrsm-pro-add-new-page.php:938
+#: admin/partials/afrsm-pro-add-new-page.php:1075
+msgid "Monday"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:804
+#: admin/partials/afrsm-pro-add-new-page.php:939
+#: admin/partials/afrsm-pro-add-new-page.php:1076
+msgid "Tuesday"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:805
+#: admin/partials/afrsm-pro-add-new-page.php:940
+#: admin/partials/afrsm-pro-add-new-page.php:1077
+msgid "Wednesday"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:806
+#: admin/partials/afrsm-pro-add-new-page.php:941
+#: admin/partials/afrsm-pro-add-new-page.php:1078
+msgid "Thursday"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:807
+#: admin/partials/afrsm-pro-add-new-page.php:942
+#: admin/partials/afrsm-pro-add-new-page.php:1079
+msgid "Friday"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:808
+#: admin/partials/afrsm-pro-add-new-page.php:943
+#: admin/partials/afrsm-pro-add-new-page.php:1080
+msgid "Saturday"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:829
+#: admin/partials/afrsm-pro-add-new-page.php:964
+#: admin/partials/afrsm-pro-add-new-page.php:1101
+msgid "Time"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:832
+#: admin/partials/afrsm-pro-add-new-page.php:968
+#: admin/partials/afrsm-pro-add-new-page.php:1105
+msgid ""
+"Select time on which time shipping method will enable on the website. This "
+"rule match with current time which is set by wordpress"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:841
+#: admin/partials/afrsm-pro-add-new-page.php:977
+#: admin/partials/afrsm-pro-add-new-page.php:1114
+msgid "From:"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:843
+#: admin/partials/afrsm-pro-add-new-page.php:979
+#: admin/partials/afrsm-pro-add-new-page.php:1116
+msgid "-"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1014
+msgid ""
+"Select start date on which date shipping method will enable on the website.\n"
+"\t\t\t\t\t\t\t\t\t\t&nbsp;&nbsp;&nbsp;<span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"\t\t\t\t\t\t\t\t\t\t<a "
+"href=\"https://docs.thedotstore.com/article/300-how-to-add-start-date-and-"
+"end-data\" target=\"_blank\">View Documentation</a><br/>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1038
+msgid ""
+"Select end date on which date shipping method will disable on the website.\n"
+"\t\t\t\t\t\t\t\t\t\t&nbsp;&nbsp;&nbsp;<span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"\t\t\t\t\t\t\t\t\t\t<a "
+"href=\"https://docs.thedotstore.com/article/300-how-to-add-start-date-and-"
+"end-data\" target=\"_blank\">View Documentation</a><br/>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1129
+msgid "Enable for logged in users?"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1130
+msgid "Display shipping method only for logged in users. Default: No"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1136
+#: admin/partials/afrsm-pro-add-new-page.php:1158
+#: admin/partials/afrsm-pro-add-new-page.php:1806
+#: admin/partials/afrsm-pro-add-new-page.php:1828
+msgid "Yes"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1140
+#: admin/partials/afrsm-pro-add-new-page.php:1162
+#: admin/partials/afrsm-pro-add-new-page.php:1810
+#: admin/partials/afrsm-pro-add-new-page.php:1832
+msgid "No"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1151
+msgid "Enable for first order"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1152
+msgid "Only apply when user will place first order. Default: No"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1173
+msgid "Allow Free Shipping"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1175
+msgid ""
+"Enable or disable free shipping. Default: False.\n"
+"\t\t\t\t\t\t\t\t\t&nbsp;&nbsp;&nbsp;<span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"\t\t\t\t\t\t\t\t\t<a "
+"href=\"https://docs.thedotstore.com/article/403-advanced-free-shipping-"
+"rules\" target=\"_blank\">View Documentation</a><br/>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1196
+msgid "Free Shipping based on"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1197
+msgid "Allow free shipping based on order amount, coupon amount or products ."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1202
+msgid "Minimum Order Amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1203
+msgid "Free Shipping on Coupon"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1207
+msgid "Free Shipping on Product"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1208
+msgid "Free Shipping on Products Quantity"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1211
+#: admin/partials/afrsm-pro-add-new-page.php:1216
+msgid "Free Shipping on Product 🔒"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1212
+#: admin/partials/afrsm-pro-add-new-page.php:1217
+msgid "Free Shipping on Products Quantity 🔒"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1232
+msgid "Free Shipping - Product"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1233
+msgid ""
+"Select products which you want to apply for free shipping. Free shipping "
+"rule active when selected product in cart."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1281
+msgid "Free Shipping - Label"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1285
+msgid ""
+"This name will be visible to the customer at the time of checkout when free "
+"shipping is available. For example \"Free Shipping\", \"Free Rate\" etc"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1314
+msgid "Free Shipping Order - Amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1315
+msgid "Maximum free shipping order amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1325
+msgid "Exclude Special Products"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1361
+msgid "Exclude Specific Category"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1381
+msgid "Exclude tax"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1382
+msgid "Exclude tax calculation from subtotal"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1396
+msgid "Apply before coupon discount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1397
+msgid "Apply free shipping amount before coupon code. Default: False."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1411
+msgid "Display notice with left amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1412
+msgid "Display the notice with the amount of price left to free shipping"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1422
+msgid "Display progress bar with notice"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1423
+msgid ""
+"Display a progress bar inside the free shipping notice showing how close "
+"the customer is to the minimum order amount."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1437
+msgid "Change the notice message"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1438
+msgid ""
+"Change the notice message. Use {LEFT_PRICE_VALUE} to get a dynamic price "
+"value."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1456
+msgid "Free Shipping Coupon - Amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1457
+msgid "Maximum free shipping coupon amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1474
+msgid "Free Shipping - Products Qty"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1475
+msgid "Minimum total cart Products quantity required to apply free shipping."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1479
+msgid "Enter quantity"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1500
+#: admin/partials/afrsm-pro-add-new-page.php:1621
+msgid "Each Weight Rule"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1502
+#: admin/partials/afrsm-pro-add-new-page.php:1624
+msgid ""
+"Enable or disable weight base shipping. <strong>Default: "
+"False</strong><br/>\n"
+"\t\t\t\t\t\t\t\t\t\t\tApply additional rule per weight in cart page.<br/>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<strong>Ex:</strong> 10 amount charges per 2 KG over "
+"10KG<br/>\n"
+"\t\t\t\t\t\t\t\t\t\t\tIn this rule Per each 2KG add charges of the amount "
+"of 10. But it will be apply over the 10KG in cart.\n"
+"\t\t\t\t\t\t\t\t\t\t\t&nbsp;&nbsp;&nbsp;\n"
+"\t\t\t\t\t\t\t\t\t\t\t<span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<a "
+"href=\"https://docs.thedotstore.com/article/401-advanced-weight-based-"
+"shipping-rules\" target=\"_blank\">View Documentation</a>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<br/>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1524
+#: admin/partials/afrsm-pro-add-new-page.php:1646
+msgid "Weight - Rate"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1525
+#: admin/partials/afrsm-pro-add-new-page.php:1648
+msgid "Maximum free shipping coupan amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1535
+#: admin/partials/afrsm-pro-add-new-page.php:1658
+msgid "Weight - Per each"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1536
+#: admin/partials/afrsm-pro-add-new-page.php:1660
+msgid "Weight per each"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1546
+#: admin/partials/afrsm-pro-add-new-page.php:1670
+msgid "Weight - Over"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1547
+#: admin/partials/afrsm-pro-add-new-page.php:1672
+msgid "Weight over"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1560
+#: admin/partials/afrsm-pro-add-new-page.php:1685
+msgid "Each Quantity Rule"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1562
+#: admin/partials/afrsm-pro-add-new-page.php:1688
+msgid ""
+"Enable or disable each quantity base shipping. <strong>Default: "
+"False</strong><br/>\n"
+"\t\t\t\t\t\t\t\t\t\t\tApply additional rule per quantity in cart page.<br/>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<strong>Ex:</strong> 10 amount charges per 2 QTY over "
+"10 QTY<br/>\n"
+"\t\t\t\t\t\t\t\t\t\t\tIn this rule Per each 2 QTY add charges of the amount "
+"of 10. But it will be apply over the 10 QTY in cart.\n"
+"\t\t\t\t\t\t\t\t\t\t\t&nbsp;&nbsp;&nbsp;\n"
+"\t\t\t\t\t\t\t\t\t\t\t<span class=\"dashicons "
+"dashicons-info-outline\"></span>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<a "
+"href=\"https://docs.thedotstore.com/article/402-advanced-quantity-based-"
+"shipping-rules\" target=\"_blank\">View Documentation</a>\n"
+"\t\t\t\t\t\t\t\t\t\t\t<br/>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1584
+#: admin/partials/afrsm-pro-add-new-page.php:1710
+msgid "Quantity - Rate"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1585
+#: admin/partials/afrsm-pro-add-new-page.php:1712
+msgid "Quantity amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1595
+#: admin/partials/afrsm-pro-add-new-page.php:1722
+msgid "Quantity - Per each"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1596
+#: admin/partials/afrsm-pro-add-new-page.php:1724
+msgid "Quantity per each"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1606
+#: admin/partials/afrsm-pro-add-new-page.php:1734
+msgid "Quantity - Over"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1607
+#: admin/partials/afrsm-pro-add-new-page.php:1736
+msgid "Quantity over"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1754
+msgid "Tooltip type"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1755
+msgid "Set which type of details you want to show on frontside. Default: Tooltip"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1760
+msgid "Tooltip"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1761
+msgid "Subtitle"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1768
+msgid "Tooltip Description"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1772
+msgid "Not for forceall shipping method and not for dropdown shipping method"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1774
+#: admin/partials/afrsm-pro-add-new-page.php:1777
+msgid "Not for dropdown shipping method"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1786
+msgid "Enter tooltip description (Max. %d characters)"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1788
+msgid "Please enter %d characters only!"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1799
+msgid "Default selected shipping?"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1800
+msgid "Set default selected shipping method on cart. Default: No"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1821
+msgid "Is Amount Taxable?"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1822
+msgid "Apply Tax. Default: No"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1844
+msgid "Shipping Provider"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1845
+msgid ""
+"Shipping provider select for order attahch with this fee as Germenized "
+"plugin does"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1866
+msgid "Additional Shipping Charges Based on Shipping Class"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1873
+msgid "These costs can optionally be added based on the "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1879
+msgid "product shipping class"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1894
+#. translators: %s is the shipping class name.
+msgid "\"%s\" shipping class cost"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1905
+msgid "Calculation type"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1910
+msgid "Per class: Charge shipping for each shipping class individually"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1913
+msgid "Per order: Charge shipping for the most expensive shipping class"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1919
+msgid "Per order: Charge shipping for the most cheapest shipping class"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1923
+#: admin/partials/afrsm-pro-add-new-page.php:1927
+msgid "Per order: Charge shipping for the most cheapest shipping class 🔒"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1940
+msgid "Shipping Method Rules"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1942
+msgid "+ Add Rule"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1951
+#: admin/partials/afrsm-pro-add-new-page.php:2456
+#: admin/partials/afrsm-pro-add-new-page.php:2637
+#: admin/partials/afrsm-pro-add-new-page.php:2821
+#: admin/partials/afrsm-pro-add-new-page.php:3001
+#: admin/partials/afrsm-pro-add-new-page.php:3184
+#: admin/partials/afrsm-pro-add-new-page.php:3374
+#: admin/partials/afrsm-pro-add-new-page.php:3557
+#: admin/partials/afrsm-pro-add-new-page.php:3739
+#: admin/partials/afrsm-pro-add-new-page.php:3923
+#: admin/partials/afrsm-pro-add-new-page.php:4105
+#: admin/partials/afrsm-pro-add-new-page.php:4296
+#: admin/partials/afrsm-pro-add-new-page.php:4476
+#: admin/partials/afrsm-pro-add-new-page.php:4667
+#: admin/partials/afrsm-pro-add-new-page.php:4853
+#: admin/partials/afrsm-pro-add-new-page.php:5040
+#: admin/partials/afrsm-pro-add-new-page.php:5225
+#: admin/partials/afrsm-pro-add-new-page.php:5403
+msgid "below"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1955
+#: admin/partials/afrsm-pro-add-new-page.php:2460
+#: admin/partials/afrsm-pro-add-new-page.php:2642
+#: admin/partials/afrsm-pro-add-new-page.php:2826
+#: admin/partials/afrsm-pro-add-new-page.php:3005
+#: admin/partials/afrsm-pro-add-new-page.php:3188
+#: admin/partials/afrsm-pro-add-new-page.php:3379
+#: admin/partials/afrsm-pro-add-new-page.php:3561
+#: admin/partials/afrsm-pro-add-new-page.php:3743
+#: admin/partials/afrsm-pro-add-new-page.php:3928
+#: admin/partials/afrsm-pro-add-new-page.php:4110
+#: admin/partials/afrsm-pro-add-new-page.php:4301
+#: admin/partials/afrsm-pro-add-new-page.php:4481
+#: admin/partials/afrsm-pro-add-new-page.php:4672
+#: admin/partials/afrsm-pro-add-new-page.php:4858
+#: admin/partials/afrsm-pro-add-new-page.php:5045
+#: admin/partials/afrsm-pro-add-new-page.php:5228
+#: admin/partials/afrsm-pro-add-new-page.php:5408
+msgid "Any One"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1956
+#: admin/partials/afrsm-pro-add-new-page.php:2461
+#: admin/partials/afrsm-pro-add-new-page.php:2643
+#: admin/partials/afrsm-pro-add-new-page.php:2827
+#: admin/partials/afrsm-pro-add-new-page.php:3006
+#: admin/partials/afrsm-pro-add-new-page.php:3189
+#: admin/partials/afrsm-pro-add-new-page.php:3380
+#: admin/partials/afrsm-pro-add-new-page.php:3562
+#: admin/partials/afrsm-pro-add-new-page.php:3744
+#: admin/partials/afrsm-pro-add-new-page.php:3929
+#: admin/partials/afrsm-pro-add-new-page.php:4111
+#: admin/partials/afrsm-pro-add-new-page.php:4302
+#: admin/partials/afrsm-pro-add-new-page.php:4482
+#: admin/partials/afrsm-pro-add-new-page.php:4673
+#: admin/partials/afrsm-pro-add-new-page.php:4859
+#: admin/partials/afrsm-pro-add-new-page.php:5046
+#: admin/partials/afrsm-pro-add-new-page.php:5229
+#: admin/partials/afrsm-pro-add-new-page.php:5409
+#: admin/partials/form-add-shipping-zone.php:45
+#: admin/partials/form-add-shipping-zone.php:77
+#: admin/partials/form-edit-shipping-zone.php:112
+#: admin/partials/form-edit-shipping-zone.php:144
+msgid "All"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1959
+#: admin/partials/afrsm-pro-add-new-page.php:2464
+#: admin/partials/afrsm-pro-add-new-page.php:2646
+#: admin/partials/afrsm-pro-add-new-page.php:2830
+#: admin/partials/afrsm-pro-add-new-page.php:3009
+#: admin/partials/afrsm-pro-add-new-page.php:3192
+#: admin/partials/afrsm-pro-add-new-page.php:3383
+#: admin/partials/afrsm-pro-add-new-page.php:3565
+#: admin/partials/afrsm-pro-add-new-page.php:3747
+#: admin/partials/afrsm-pro-add-new-page.php:3932
+#: admin/partials/afrsm-pro-add-new-page.php:4114
+#: admin/partials/afrsm-pro-add-new-page.php:4305
+#: admin/partials/afrsm-pro-add-new-page.php:4485
+#: admin/partials/afrsm-pro-add-new-page.php:4676
+#: admin/partials/afrsm-pro-add-new-page.php:4862
+#: admin/partials/afrsm-pro-add-new-page.php:5049
+#: admin/partials/afrsm-pro-add-new-page.php:5232
+#: admin/partials/afrsm-pro-add-new-page.php:5412
+msgid "rule match"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:1966
+msgid ""
+"Add different conditional rules to display this shipping method to your "
+"customer. <a "
+"href=\"https://docs.thedotstore.com/article/102-shipping-rules-or-"
+"conditions\" target=\"_blank\">View Documentation</a>"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2069
+#: admin/partials/afrsm-pro-add-new-page.php:2081
+msgid ""
+"Please make sure that when you add rules in\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tAdvanced Pricing > Cost per Product "
+"Section It contains in above selected product list,\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\totherwise it may be not apply proper "
+"shipping charges. For more detail please view\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tour documentation at "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2093
+msgid ""
+"Please make sure that when you add rules in\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tAdvanced Pricing > Cost per Category "
+"Section It contains in above selected category list,\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\totherwise it may be not apply proper "
+"shipping charges. For more detail please view\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tour documentation at "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2160
+msgid ""
+"Please make sure that when you add rules in\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tAdvanced Pricing > Cost per weight "
+"Section It contains in above entered weight,\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\totherwise it may be not apply proper "
+"shipping charges. For more detail please view\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tour documentation at "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2176
+msgid "This rule will work for Force All Shipping Method in master setting "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2360
+msgid "Advanced Shipping Price Rules"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2365
+msgid ""
+"If enabled this Advanced Pricing button only than below all rule's will go "
+"for apply to shipping method."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2444
+#: admin/partials/afrsm-pro-add-new-page.php:2624
+#: admin/partials/afrsm-pro-add-new-page.php:2808
+#: admin/partials/afrsm-pro-add-new-page.php:2989
+#: admin/partials/afrsm-pro-add-new-page.php:3171
+#: admin/partials/afrsm-pro-add-new-page.php:3361
+#: admin/partials/afrsm-pro-add-new-page.php:3545
+#: admin/partials/afrsm-pro-add-new-page.php:3727
+#: admin/partials/afrsm-pro-add-new-page.php:3910
+#: admin/partials/afrsm-pro-add-new-page.php:4092
+#: admin/partials/afrsm-pro-add-new-page.php:4283
+#: admin/partials/afrsm-pro-add-new-page.php:4463
+#: admin/partials/afrsm-pro-add-new-page.php:4655
+#: admin/partials/afrsm-pro-add-new-page.php:4840
+#: admin/partials/afrsm-pro-add-new-page.php:5027
+#: admin/partials/afrsm-pro-add-new-page.php:5214
+#: admin/partials/afrsm-pro-add-new-page.php:5390
+msgid "+ Add Shipping Rates"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2469
+#: admin/partials/afrsm-pro-add-new-page.php:2651
+#: admin/partials/afrsm-pro-add-new-page.php:2835
+#: admin/partials/afrsm-pro-add-new-page.php:3014
+#: admin/partials/afrsm-pro-add-new-page.php:3197
+#: admin/partials/afrsm-pro-add-new-page.php:3388
+#: admin/partials/afrsm-pro-add-new-page.php:3570
+#: admin/partials/afrsm-pro-add-new-page.php:3752
+#: admin/partials/afrsm-pro-add-new-page.php:3937
+#: admin/partials/afrsm-pro-add-new-page.php:4119
+#: admin/partials/afrsm-pro-add-new-page.php:4310
+#: admin/partials/afrsm-pro-add-new-page.php:4490
+#: admin/partials/afrsm-pro-add-new-page.php:4681
+#: admin/partials/afrsm-pro-add-new-page.php:4867
+#: admin/partials/afrsm-pro-add-new-page.php:5054
+#: admin/partials/afrsm-pro-add-new-page.php:5237
+msgid "View Documentation"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2476
+#: admin/partials/afrsm-pro-add-new-page.php:2658
+#: admin/partials/afrsm-pro-add-new-page.php:2842
+msgid "Product"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2477
+#: admin/partials/afrsm-pro-add-new-page.php:5245
+msgid ""
+"Select a product to apply the shipping amount to when the min/max quantity "
+"match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2480
+#: admin/partials/afrsm-pro-add-new-page.php:3025
+#: admin/partials/afrsm-pro-add-new-page.php:3581
+#: admin/partials/afrsm-pro-add-new-page.php:4130
+#: admin/partials/afrsm-pro-add-new-page.php:4692
+#: admin/partials/afrsm-pro-add-new-page.php:5248
+msgid "Min Quantity "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2481
+#: admin/partials/afrsm-pro-add-new-page.php:5249
+msgid ""
+"You can set a minimum product quantity per row before the shipping amount "
+"is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2484
+#: admin/partials/afrsm-pro-add-new-page.php:3029
+#: admin/partials/afrsm-pro-add-new-page.php:3585
+#: admin/partials/afrsm-pro-add-new-page.php:4696
+#: admin/partials/afrsm-pro-add-new-page.php:5252
+msgid "Max Quantity "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2485
+#: admin/partials/afrsm-pro-add-new-page.php:5253
+msgid ""
+"You can set a maximum product quantity per row before the shipping amount "
+"is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2488
+#: admin/partials/afrsm-pro-add-new-page.php:2671
+#: admin/partials/afrsm-pro-add-new-page.php:2854
+#: admin/partials/afrsm-pro-add-new-page.php:3033
+#: admin/partials/afrsm-pro-add-new-page.php:3217
+#: admin/partials/afrsm-pro-add-new-page.php:3407
+#: admin/partials/afrsm-pro-add-new-page.php:3589
+#: admin/partials/afrsm-pro-add-new-page.php:3771
+#: admin/partials/afrsm-pro-add-new-page.php:3956
+#: admin/partials/afrsm-pro-add-new-page.php:4138
+#: admin/partials/afrsm-pro-add-new-page.php:4329
+#: admin/partials/afrsm-pro-add-new-page.php:4510
+#: admin/partials/afrsm-pro-add-new-page.php:4700
+#: admin/partials/afrsm-pro-add-new-page.php:4886
+#: admin/partials/afrsm-pro-add-new-page.php:5073
+#: admin/partials/afrsm-pro-add-new-page.php:5256
+#: admin/partials/afrsm-pro-add-new-page.php:5432
+msgid "Shipping Amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2489
+#: admin/partials/afrsm-pro-add-new-page.php:5257
+msgid ""
+"A fixed amount (e.g. 5 / -5), percentage (e.g. 5% / -5%) to add as a fee. "
+"Percentage and minus amount will apply based on cart subtotal."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2562
+#: admin/partials/afrsm-pro-add-new-page.php:2747
+#: admin/partials/afrsm-pro-add-new-page.php:2924
+#: admin/partials/afrsm-pro-add-new-page.php:3108
+#: admin/partials/afrsm-pro-add-new-page.php:3294
+#: admin/partials/afrsm-pro-add-new-page.php:3479
+#: admin/partials/afrsm-pro-add-new-page.php:3664
+#: admin/partials/afrsm-pro-add-new-page.php:3846
+#: admin/partials/afrsm-pro-add-new-page.php:4028
+#: admin/partials/afrsm-pro-add-new-page.php:4205
+#: admin/partials/afrsm-pro-add-new-page.php:4394
+#: admin/partials/afrsm-pro-add-new-page.php:4580
+#: admin/partials/afrsm-pro-add-new-page.php:4775
+#: admin/partials/afrsm-pro-add-new-page.php:5148
+#: admin/partials/afrsm-pro-add-new-page.php:5330
+#: admin/partials/afrsm-pro-add-new-page.php:5494
+msgid ""
+"If entered shipping amount is less than cart subtotal it will reflect with "
+"minus sign (EX: $ -10.00) OR If entered shipping amount is more than cart "
+"subtotal then the total amount shown as zero (EX: Total: 0): "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2610
+#: admin/partials/afrsm-pro-add-new-page.php:2659
+msgid "Product Subtotal"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2662
+#: admin/partials/afrsm-pro-add-new-page.php:3208
+#: admin/partials/afrsm-pro-add-new-page.php:3763
+#: admin/partials/afrsm-pro-add-new-page.php:4501
+#: admin/partials/afrsm-pro-add-new-page.php:5065
+msgid "Min Subtotal "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2663
+#: admin/partials/afrsm-pro-add-new-page.php:3209
+msgid ""
+"You can set a minimum total cart subtotal per row before the shipping "
+"amount is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2667
+#: admin/partials/afrsm-pro-add-new-page.php:3213
+msgid ""
+"You can set a maximum total cart subtotal per row before the shipping "
+"amount is\n"
+"\t\t\t\t\t\t\t\t\t\t\t\t\t\tapplied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2672
+#: admin/partials/afrsm-pro-add-new-page.php:2855
+#: admin/partials/afrsm-pro-add-new-page.php:3034
+#: admin/partials/afrsm-pro-add-new-page.php:3218
+#: admin/partials/afrsm-pro-add-new-page.php:3408
+#: admin/partials/afrsm-pro-add-new-page.php:3590
+#: admin/partials/afrsm-pro-add-new-page.php:3772
+#: admin/partials/afrsm-pro-add-new-page.php:3957
+#: admin/partials/afrsm-pro-add-new-page.php:4139
+#: admin/partials/afrsm-pro-add-new-page.php:4330
+#: admin/partials/afrsm-pro-add-new-page.php:4511
+#: admin/partials/afrsm-pro-add-new-page.php:5074
+#: admin/partials/afrsm-pro-add-new-page.php:5433
+msgid ""
+"A fixed amount (e.g. 5 / -5) percentage (e.g. 5% / -5%) to add as a fee. "
+"Percentage and minus amount will apply based on cart subtotal."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2843
+msgid ""
+"Select a product to apply the shipping amount to when the min/max weight "
+"match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2846
+#: admin/partials/afrsm-pro-add-new-page.php:3399
+#: admin/partials/afrsm-pro-add-new-page.php:3948
+#: admin/partials/afrsm-pro-add-new-page.php:4321
+msgid "Min Weight "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2847
+msgid ""
+"You can set a minimum product weight per row before the shipping amount is "
+"applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2850
+#: admin/partials/afrsm-pro-add-new-page.php:3403
+#: admin/partials/afrsm-pro-add-new-page.php:3952
+msgid "Max Weight "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:2851
+msgid ""
+"You can set a maximum product weight per row before the shipping amount is "
+"applied. Leave empty then will set with infinte"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3021
+#: admin/partials/afrsm-pro-add-new-page.php:3204
+#: admin/partials/afrsm-pro-add-new-page.php:3395
+msgid "Category"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3022
+msgid ""
+"Select a category to apply the shipping amount to when the min/max quantity "
+"match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3026
+msgid ""
+"You can set a minimum category quantity per row before the shipping amount "
+"is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3030
+msgid ""
+"You can set a maximum category quantity per row before the shipping amount "
+"is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3157
+#: admin/partials/afrsm-pro-add-new-page.php:3205
+msgid "Category Subtotal"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3396
+msgid ""
+"Select a category to apply the shipping amount to when the min/max weight "
+"match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3400
+msgid ""
+"You can set a minimum category weight per row before the shipping amount is "
+"applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3404
+msgid ""
+"You can set a maximum category weight per row before the shipping amount is "
+"applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3577
+#: admin/partials/afrsm-pro-add-new-page.php:3759
+#: admin/partials/afrsm-pro-add-new-page.php:3944
+msgid "Tag"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3578
+#: admin/partials/afrsm-pro-add-new-page.php:3760
+msgid ""
+"Select a tag to apply the shipping amount to when the min/max quantity "
+"match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3582
+msgid ""
+"You can set a minimum tag quantity per row before the shipping amount is "
+"applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3586
+msgid ""
+"You can set a maximum tag quantity per row before the shipping amount is "
+"applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3764
+msgid ""
+"You can set a minimum tag subtotal per row before the shipping amount is "
+"applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3767
+#: admin/partials/afrsm-pro-add-new-page.php:5069
+msgid "Max Subtotal "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3768
+msgid ""
+"You can set a maximum tag subtotal per row before the shipping amount is "
+"applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3945
+msgid "Select a tag to apply the shipping amount to when the min/max weight match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3949
+msgid ""
+"You can set a minimum tag weight per row before the shipping amount is "
+"applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:3953
+msgid ""
+"You can set a maximum tag weight per row before the shipping amount is "
+"applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4078
+#: admin/partials/afrsm-pro-add-new-page.php:4126
+#: admin/partials/afrsm-pro-add-new-page.php:4127
+msgid "Total Cart Qty"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4131
+msgid ""
+"You can set a minimum total cart quantity per row before the shipping "
+"amount is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4134
+msgid "Max Quantity"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4135
+msgid ""
+"You can set a maximum total cart quantity per row before the shipping "
+"amount is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4269
+#: admin/partials/afrsm-pro-add-new-page.php:4317
+#: admin/partials/afrsm-pro-add-new-page.php:4318
+msgid "Total Cart Weight"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4322
+msgid ""
+"You can set a minimum total cart weight per row before the shipping amount "
+"is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4326
+msgid ""
+"You can set a maximum total cart weight per row before the shipping amount "
+"is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4449
+#: admin/partials/afrsm-pro-add-new-page.php:4497
+#: admin/partials/afrsm-pro-add-new-page.php:4498
+msgid "Total Cart Subtotal"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4502
+msgid ""
+"You can set a minimum total cart subtotal per row before the shipping "
+"amount is\n"
+"\t\t\t\t\t\t\t\t\t\t\t\tapplied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4507
+msgid ""
+"You can set a maximum total cart subtotal per row before the shipping "
+"amount is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4689
+msgid ""
+"Select a shipping class to apply the shipping amount to when the min/max "
+"quantity match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4693
+msgid ""
+"You can set a minimum shipping class cart quantity per row before the "
+"shipping amount is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4697
+msgid ""
+"You can set a maximum shipping class cart quantity per row before the "
+"shipping amount is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4701
+msgid ""
+"A fixed amount (e.g. 5 / -5) percentage (e.g. 5% / -5%) to add as a fee. "
+"Percentage and minus amount will apply based on cart quantity."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4875
+msgid ""
+"Select a shipping class to apply the shipping amount to when the min/max "
+"weight match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4879
+msgid ""
+"You can set a minimum shipping class cart weight per row before the "
+"shipping amount is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4883
+msgid ""
+"You can set a maximum shipping class cart weight per row before the "
+"shipping amount is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4887
+msgid ""
+"A fixed amount (e.g. 5 / -5) percentage (e.g. 5% / -5%) to add as a fee. "
+"Percentage and minus amount will apply based on cart weight."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:4961
+msgid ""
+"If entered shipping amount is less than cart weight it will reflect with "
+"minus sign (EX: $ -10.00) OR If entered shipping amount is more than cart "
+"weight then the total amount shown as zero (EX: Total: 0): "
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5062
+msgid ""
+"Select a shipping class to apply the shipping amount to when the min/max "
+"subtotal match."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5066
+msgid ""
+"You can set a minimum shipping class cart subtotal per row before the "
+"shipping amount is applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5070
+msgid ""
+"You can set a maximum shipping class cart subtotal per row before the "
+"shipping amount is applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5204
+msgid "Cost on Product Attributes"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5244
+msgid "Product Attributes"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5421
+msgid ""
+"Unique products or variations in the cart. Each variation counts as a "
+"separate line item. Bundle products count as one line item."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5425
+msgid ""
+"You can set a minimum cart line items per row before the shipping amount is "
+"applied."
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5429
+msgid ""
+"You can set a maximum cart line items per row before the shipping amount is "
+"applied. Leave empty then will set with infinite"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5468
+msgid "Min line items"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5477
+msgid "Max line items"
+msgstr ""
+
+#: admin/partials/afrsm-pro-add-new-page.php:5485
+msgid "amount"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:80
+msgid "How to Get Started"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:81
+msgid "Welcome to Flat Rate Shipping Plugin"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:82
+msgid ""
+"Thank you for choosing our top-rated WooCommerce Shipping plugin. Our "
+"user-friendly interface makes setting up flat rate shipping straightforward."
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:87
+#. translators: %s: YouTube channel link
+msgid ""
+"To help you get started, watch the quick tour video on the right. For more "
+"help, explore our help documents or visit our %s for detailed video "
+"tutorials."
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:88
+msgid "YouTube channel"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:93
+msgid "Manage Shipping Rules"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:94
+msgid "Read the Setup Guide"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:98
+msgid "Plugin Tour"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:106
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:303
+msgid "Premium title icon"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:106
+msgid "Get Flat Rate Shipping Pro and unlock more features."
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:107
+msgid ""
+"Upgrade to Pro and supercharge your WooCommerce shipping with flexible, "
+"rule-based flat rate options that help you handle complex scenarios with "
+"ease."
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:108
+msgid "Key Features"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:111
+msgid "Create unlimited shipping methods with advanced conditions"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:112
+msgid "Target shipping by product, category, location, or user role"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:113
+msgid "Apply rates by weight, quantity, or cart subtotal"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:114
+msgid "Force users to select shipping before placing order"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:115
+msgid "Schedule shipping methods for specific dates or holidays"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:116
+msgid "Merge multiple rules into one clear shipping option"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:121
+msgid "Unlock Powerful Features"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:126
+#: admin/partials/afrsm-upgrade-dashboard.php:215
+msgid "Personal Plan"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:133
+msgid "Our Other Free Plugins"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:316
+#. translators: %s: Plugin name.
+msgid "Manage %s"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:317
+msgid "Manage"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:349
+#. translators: %s: Number of installations.
+msgid "%s Active Installations"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:12
+msgid "Quick info"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:16
+msgid "Product Type"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:17
+msgid "WooCommerce Plugin"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:20
+msgid "Product Name"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:24
+msgid "Installed Version"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:28
+msgid "License & Terms of use"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:31
+msgid "Click here"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:33
+msgid " to view license and terms of use."
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:37
+msgid "Help & Support"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:41
+msgid "Quick Start"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:44
+msgid "Guide Documentation"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:47
+msgid "Support Forum"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:53
+msgid "Localization"
+msgstr ""
+
+#: admin/partials/afrsm-pro-information-page.php:54
+msgid "English, German"
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:266
+msgid "Shipping Methods"
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:272
+msgid "Add New 🔒"
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:276
+#: admin/partials/afrsm-pro-list-page.php:281
+msgid "Add New"
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:289
+#. translators: %s: is the search term
+msgid "Search results for &#8220;%s&#8221;"
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:291
+msgid "Search"
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:299
+#. translators: %s: is the note text
+msgid ""
+"%s: We've implemented a new sorting method for shipping rules. Before "
+"syncing, we recommend backing up your current shipping methods. Please note "
+"that if you have a large number of shipping methods, the sync process may "
+"take some time. After the sync is complete, verify that the sorting order "
+"is correct to ensure accuracy."
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:300
+msgid "Note"
+msgstr ""
+
+#: admin/partials/afrsm-pro-list-page.php:303
+msgid "Sync sorting"
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:118
+msgid "Could not save zone. Please try again."
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:169
+msgid "Zone name is required"
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:179
+msgid " Zone type is required"
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:206
+msgid "You must choose at least 1 country to add a zone."
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:216
+msgid "You must choose at least 1 city to add city zone."
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:230
+msgid "You must choose at least 1 postcode to add postcode zone."
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:280
+msgid "Error saving zone."
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:287
+msgid "Back to zones."
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:289
+msgid "Shipping zone saved."
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:356
+msgid "Shipping Zones"
+msgstr ""
+
+#: admin/partials/afrsm-pro-shipping-zone-page.php:358
+#: admin/partials/html-zone-list.php:24
+msgid "Add Zone"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:52
+msgid "Advanced Shipping Rules"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:53
+msgid ""
+"Easily set advanced shipping rules based on product, category, tag, "
+"subtotal, quantity, and more with our Premium Flat Rate plugin."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:56
+msgid ""
+"Our powerful tool empowers online store owners to create unlimited advanced "
+"shipping rules that match their business needs perfectly. Set rules based "
+"on item quantity, product weight, categories, user roles, shipping class, "
+"etc."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:59
+msgid ""
+"According to the rule, add $15 shipping charges for orders with subtotals "
+"ranging from $50 to $100."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:60
+msgid ""
+"Reward loyal customers by providing free shipping on all orders for users "
+"with specific roles, enhancing their shopping satisfaction."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:64
+msgid "Flexible Tiered Shipping Solutions"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:65
+msgid ""
+"Using various dynamic variables, our flat rate shipping formulas allow you "
+"to set shipping fees effortlessly."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:68
+msgid ""
+"Our cutting-edge plugin empowers you to effortlessly set up multiple "
+"shipping charges based on various ranges such as products, categories, "
+"shipping class, weight, total sale, and more."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:71
+msgid ""
+"Ex, lets you offer special shipping rates to customers. If a customer adds "
+"‘Product 1’ or ‘Product 2’ to their cart with Quantity of the cart must be "
+"greater than 3."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:72
+msgid ""
+"For example, customers who pay cash on delivery have a flat shipping fee of "
+"$5."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:76
+msgid "Personalized Shipping for Every User"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:77
+msgid ""
+"Set up user-based shipping costs to capitalize on demand from specific "
+"users or user groups."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:80
+msgid ""
+"Our user-based shipping feature allows customized shipping options for "
+"different user roles or groups. Provide a tailored shipping experience that "
+"delights your customers and boosts loyalty."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:83
+msgid ""
+"E.g, we can select a user role from a plugin setting like \"Customer\", So "
+"once the user login with the customer role then this shipping will apply."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:84
+msgid "User-specific shipping charges."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:88
+msgid "Force All Shipping"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:89
+msgid ""
+"Leverage user demand with the option to merge bulk orders of multiple "
+"products into one, non-optional shipping cost."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:92
+msgid ""
+"When multiple shipping methods are enabled, and If the store owner wants to "
+"charge the sum of all applicable shipping method charges, then this feature "
+"is very useful."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:95
+msgid "Merge all shipping methods to one shipping method."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:96
+msgid ""
+"This option will allow you to display the highest or lowest available "
+"shipping method."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:97
+msgid "Merge WooCommerce shipping method with us using this option."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:101
+msgid "Time-Bound Shipping"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:102
+msgid ""
+"Effortlessly configure shipping for special days like festivals, nights, "
+"holidays, and more. Provide timely deliveries for a seamless customer "
+"experience."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:105
+msgid ""
+"Timely Deliveries, Every Occasion. Our time-based shipping method lets you "
+"configure shipping options for festivals, nights, holidays, and more, "
+"ensuring a seamless customer experience."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:108
+msgid ""
+"We can display shipping methods for deliveries from 03-07-2024 to "
+"18-07-2024, between 5 AM to 11 AM."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:109
+msgid ""
+"With our day-wise shipping feature, schedule deliveries based on specific "
+"days or weekdays."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:113
+msgid "Zone-Based Shipping"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:114
+msgid ""
+"Benefit from assigning zone-based shipping costs defined by postcode, city, "
+"state, and more."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:117
+msgid ""
+"It allows you to set customized shipping costs based on postcodes, cities, "
+"states, and more. Provide a seamless shopping experience with shipping fees "
+"specific to each customer's location."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:120
+msgid ""
+"Apply the designated shipping method for seamless delivery within European "
+"countries."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:121
+msgid ""
+"Our shipping solution allows you to ship to specific postcodes, cities, "
+"countries, and states from the list."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:125
+msgid "Customize Free Shipping Rules"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:126
+msgid ""
+"Effortlessly set conditions for free shipping based on order value or "
+"specific products, and coupon usage."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:129
+msgid ""
+"Unlock the power to offer free shipping based on order amount, specific "
+"products, and coupon usage."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:132
+msgid ""
+"E.g., Set free shipping for orders with a subtotal greater than $60. "
+"Exclude \"Product 2\" from the subtotal calculation."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:133
+msgid ""
+"E.g., Customers can enjoy free shipping on their orders by using a coupon. "
+"To qualify, the coupon total must be greater than $50."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:137
+msgid "Weight-Based Shipping Charges"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:138
+msgid ""
+"Our feature allows you to set shipping charges based on product weight. "
+"Provide accurate and fair shipping charges."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:141
+msgid ""
+"Our feature calculates shipping costs based on product weight, ensuring "
+"fair and reliable rates for customers."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:144
+msgid ""
+"E.g., orders weighing 5 kgs or less have a flat shipping fee of $3 0. For "
+"each additional 2 kgs, $5 is added to the total shipping charge."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:145
+msgid ""
+"E.g., 9 kgs order would have a shipping fee of $40, Calculation is like "
+"$30(base charge) + 14kgs of product weight in the cart(where only add "
+"additional charge on 4kgs(9kgs - 5kgs )) which is calculated as $10."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:153
+msgid "Upgrade to Unlock Premium Features"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:154
+msgid ""
+"Check out the advanced features, simplify product management & reduce "
+"returns by upgrading to premium!"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:158
+msgid "Discover Our Top Key Features"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:171
+msgid "Close"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:217
+msgid "Personal"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:223
+msgid "month"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:226
+#. translators: %s : the annual plugin price
+msgid "Pay $%s today. Renews in 12 months."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:231
+msgid "1 site"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:232
+msgid "Great for website owners with a single WooCommerce Store"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:235
+#: admin/partials/afrsm-upgrade-dashboard.php:337
+msgid "Get The Premium Version"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:236
+msgid "Trusted by 100,000+ store owners and WP experts!"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:241
+msgid "14-Day money-back guarantee"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:244
+msgid "14-Day Satisfaction Guarantee"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:245
+msgid ""
+"You are fully protected by our 100% Satisfaction Guarantee. If over the "
+"next 14 days you are unhappy with our plugin or have an issue that we are "
+"unable to resolve, we'll happily consider offering a 100% refund of your "
+"money."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:249
+msgid "Best solution for complex shipping"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:251
+msgid ""
+"After struggling for a long time, we finally managed to <strong>fully "
+"automate our shipping</strong> thanks to the Flat Rate Shipping plugin, "
+"which <strong>saved us a lot of valuable time.</strong>"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:258
+msgid "Customer Profile Image"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:261
+msgid "Pim Grootnibbelink"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:272
+msgid "Verified Customer"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:281
+msgid "FAQs"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:285
+msgid "Do you offer support for the plugin? What’s it like?"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:292
+#. translators: %1$s: the link to the knowledge base, %2$s: is the link to the
+#. support ticket.
+msgid ""
+"Yes! You can read our %1$s or submit a  %2$s. We are very responsive and "
+"strive to do our best to help you."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:293
+msgid "knowledge base"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:294
+msgid "support ticket"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:303
+msgid "What payment methods do you accept?"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:306
+msgid ""
+"You can pay with your credit card using Stripe checkout. Or your PayPal "
+"account."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:311
+msgid "What’s your refund policy?"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:314
+msgid "We have a 14-day money-back guarantee."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:319
+msgid "I have more questions…"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-dashboard.php:326
+#. translators: %s: the email address for support.
+msgid "No problem, we’re happy to help! Please reach out at %s."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:46
+#. translators: %s: is the discount percentage
+msgid "Unlock Premium Features with a %s%% Discount!"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:51
+#: dotstore-analytics/dots-marketing-popup.php:22
+msgid "Unlock Premium Features Today!"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:59
+msgid ""
+"Unlock a world of possibilities for your WooCommerce store with our Premium "
+"Flat Rate Shipping plugin!"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:61
+msgid "Set advanced shipping rules by product, category, and more."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:62
+msgid "Personalize shipping costs for specific users or user groups."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:63
+msgid "Configure time-bound shipping for special days and holidays."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:64
+msgid "Set weight-based shipping charges for accurate and fair costs."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:68
+#: admin/partials/header/plugin-header.php:71
+#: admin/partials/header/plugin-header.php:79
+#: dotstore-analytics/dots-marketing-popup.php:10
+msgid "Upgrade Now"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:69
+msgid "14-day, no-questions-asked money-back guarantee."
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:73
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: admin/partials/afrsm-upgrade-popup.php:77
+msgid "No thanks, I'm not interested"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:25
+msgid "United States"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:41
+msgid "Flat %s20 for all US orders"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:47
+msgid "Simple flat-rate shipping across the United States."
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:53
+msgid "Free shipping above %s299"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:59
+msgid "Encourage large orders with free shipping thresholds."
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:63
+msgid "Dynamic Shipping charge (9%)"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:64
+msgid "Apply the dynamic shipping charges of 9% to the total order amount."
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:75
+msgid "Select Country:"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:83
+msgid "Shipping cost (%s)"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:95
+msgid "Free Shipping Threshold"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:102
+msgid "Percentage of cart subtotal (%)"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:110
+msgid "Estimated Delivery"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:112
+msgid "e.g. 2-5 days"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:116
+msgid "Rule name"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:124
+msgid "e.g. US Flat Rate"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:128
+msgid "e.g. Free over $299"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:132
+msgid "e.g. 9% Shipping"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:137
+msgid "Select a pre-configured shipping rules to getting started"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:138
+msgid "Settings auto-filled from your templates. Adjust as needed."
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:139
+msgid "Activate and test shipping"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:140
+msgid "Review your shipping rule before activation"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:141
+msgid "Activate Shipping Rule"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:142
+msgid "Your first shipping rule has been successfully published!"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:144
+msgid "Build additional shipping rules for different regions or conditions"
+msgstr ""
+
+#: admin/partials/ds-setup-wizard-config.php:146
+msgid "Check the created shipping method and start with the other shipping methods."
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:29
+#: admin/partials/form-edit-shipping-zone.php:98
+msgid "Zone Type"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:34
+#: admin/partials/form-edit-shipping-zone.php:103
+msgid "Country based"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:37
+#: admin/partials/form-add-shipping-zone.php:97
+#: admin/partials/form-add-shipping-zone.php:128
+#: admin/partials/form-edit-shipping-zone.php:106
+#: admin/partials/form-edit-shipping-zone.php:164
+#: admin/partials/form-edit-shipping-zone.php:203
+msgid "Choose countries&hellip;"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:46
+#: admin/partials/form-add-shipping-zone.php:78
+#: admin/partials/form-edit-shipping-zone.php:113
+#: admin/partials/form-edit-shipping-zone.php:145
+msgid "None"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:47
+#: admin/partials/form-edit-shipping-zone.php:114
+msgid "Africa Country"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:48
+#: admin/partials/form-edit-shipping-zone.php:115
+msgid "Antarctica Country"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:49
+#: admin/partials/form-edit-shipping-zone.php:116
+msgid "Asia Country"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:50
+#: admin/partials/form-add-shipping-zone.php:81
+#: admin/partials/form-edit-shipping-zone.php:117
+#: admin/partials/form-edit-shipping-zone.php:148
+msgid "EU States"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:51
+#: admin/partials/form-edit-shipping-zone.php:118
+msgid "North America"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:52
+#: admin/partials/form-edit-shipping-zone.php:119
+msgid "Oceania"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:53
+#: admin/partials/form-edit-shipping-zone.php:120
+msgid "South America"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:60
+#: admin/partials/form-edit-shipping-zone.php:127
+msgid "States based"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:63
+#: admin/partials/form-edit-shipping-zone.php:130
+msgid "Choose states/counties&hellip;"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:79
+#: admin/partials/form-edit-shipping-zone.php:146
+msgid "Africa States"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:80
+#: admin/partials/form-edit-shipping-zone.php:147
+msgid "Asia States"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:82
+#: admin/partials/form-edit-shipping-zone.php:149
+msgid "US States"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:83
+#: admin/partials/form-edit-shipping-zone.php:150
+msgid "Oceania States"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:94
+msgid "Cites based"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:112
+msgid "Cites"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:113
+#: admin/partials/form-edit-shipping-zone.php:180
+msgid "List 1 city per line."
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:125
+#: admin/partials/form-edit-shipping-zone.php:199
+msgid "Postcodes/zips based"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:144
+#: admin/partials/form-edit-shipping-zone.php:221
+msgid ""
+"List 1 postcode per line. Wildcards (*) and ranges (for numeric postcodes) "
+"are supported. If you have space in postcode then please add = (equal to) "
+"instead of space EX: Postcode - ES2 ABS then You can enter ES2=*"
+msgstr ""
+
+#: admin/partials/form-add-shipping-zone.php:153
+msgid "Add shipping zone"
+msgstr ""
+
+#: admin/partials/form-edit-shipping-zone.php:73
+msgid "Edit Shipping Zone"
+msgstr ""
+
+#: admin/partials/form-edit-shipping-zone.php:93
+msgid "Enable this zone"
+msgstr ""
+
+#: admin/partials/form-edit-shipping-zone.php:161
+msgid "Cities based"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:46
+#: includes/class-advanced-flat-rate-shipping-for-woocommerce.php:372
+msgid "Support"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:51
+msgid "Suggest"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:56
+msgid "Help"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:64
+msgid "My Account"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:113
+msgid "Thank you for purchasing the plugin!"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:114
+msgid "You are currently using the free version of Flat Rate Shipping."
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:118
+msgid ""
+"To use pro features, please <strong>remove this free plugin</strong> and "
+"<strong>install and activate the premium version</strong>. Don't worry — "
+"this will not remove any of your shipping rules or settings. Once you "
+"activate the premium version, all your settings will be automatically "
+"restored."
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:128
+msgid "View step-by-step guide"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:140
+msgid "Go to Onboarding"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:141
+msgid "Start your onboarding to get started with Flat Rate Shipping plugin!"
+msgstr ""
+
+#: admin/partials/header/plugin-header.php:143
+msgid "Onboarding"
+msgstr ""
+
+#: admin/partials/html-zone-list.php:18
+msgid "Fetch Your Old Shipping Zone"
+msgstr ""
+
+#: advanced-flat-rate-shipping-for-woocommerce.php:382
+msgid ""
+"Get improved features and faster fixes by sharing non-sensitive data via "
+"usage-tracking. This will help us make the plugin more compatible with your "
+"site. No personal data is tracked or stored."
+msgstr ""
+
+#: constants.php:75
+msgid "Apply Extra Fees with Free Shipping"
+msgstr ""
+
+#: constants.php:76
+msgid "This will give you premium plugin on discount!"
+msgstr ""
+
+#: constants.php:78
+msgid "Improves Profit Margins Today"
+msgstr ""
+
+#: constants.php:82
+msgid "Set additional fees for express or special delivery methods."
+msgstr ""
+
+#: constants.php:83
+msgid "Apply fixed or percentage-based charges automatically during checkout."
+msgstr ""
+
+#: constants.php:84
+msgid ""
+"Create conditional rules based on cart total, product type, or shipping "
+"location."
+msgstr ""
+
+#: constants.php:91
+msgid ""
+"You can turn off this button, if you do not need to apply this shipping "
+"amount."
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:202
+msgid "Get {{offer}} Off – Go Premium and Boost Your Experience"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:313
+msgid "Configure plugin"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:317
+msgid "Activate premium plugin"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:333
+msgid "Invalid nonce"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:343
+msgid "Event type is missing"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:350
+msgid "Plugin ID is missing"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:354
+msgid "Invalid plugin ID"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:362
+msgid "Marketing website is missing"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:367
+msgid "Marketing plugin title is missing"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:388
+msgid "Error occurred while sending data"
+msgstr ""
+
+#: dotstore-analytics/class-dotstore-tracking-and-analytics.php:395
+msgid "Event tracked successfully"
+msgstr ""
+
+#: dotstore-analytics/dots-marketing-popup.php:34
+msgid "Limited Time Only – Grab It Before It’s Gone!"
+msgstr ""
+
+#: includes/class-advanced-flat-rate-shipping-for-woocommerce.php:371
+msgid "Docs"
+msgstr ""
+
+#: includes/class-afrsm-store-api.php:71
+msgid "Free shipping notices for block cart and checkout."
+msgstr ""
+
+#: public/class-advanced-flat-rate-shipping-for-woocommerce-public.php:211
+#: public/class-advanced-flat-rate-shipping-for-woocommerce-public.php:714
+msgid "Combine Shipping"
+msgstr ""
+
+#: public/class-advanced-flat-rate-shipping-for-woocommerce-public.php:576
+#: public/class-advanced-flat-rate-shipping-for-woocommerce-public.php:590
+#: public/class-advanced-flat-rate-shipping-for-woocommerce-public.php:604
+#: public/class-advanced-flat-rate-shipping-for-woocommerce-public.php:609
+msgid "Total Shipping"
+msgstr ""
+
+#: public/class-advanced-flat-rate-shipping-for-woocommerce-public.php:724
+msgid "tooltip"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:5930
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:5938
+#: admin/partials/afrsm-init-shipping-methods.php:2539
+#: admin/partials/afrsm-init-shipping-methods.php:2547
+#. translators: %d is the column key
+#. translators: %d is the index key
+#. translators: %d: is the column key that does not exist in the array.
+#. translators: %d: is the index key that does not exist in the array.
+msgctxt "array key error"
+msgid "Key %d does not exist in array"
+msgstr ""
+
+#: admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php:5943
+#: admin/partials/afrsm-init-shipping-methods.php:2552
+#. translators: %d is the index key
+#. translators: %d: is the index key that does not contain scalar value.
+msgctxt "array key error"
+msgid "Key %d does not contain scalar value"
+msgstr ""
+
+#: admin/list-tables/class-wc-flat-rate-rule-table.php:284
+#. translators: %s: Number of posts.
+msgctxt "posts"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:212
+#. translators: %s: Plugin name and version.
+msgctxt "plugin"
+msgid "Install %s now"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:214
+#: admin/partials/afrsm-pro-get-started-page.php:219
+msgctxt "plugin"
+msgid "Install Free Plugin"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:233
+#. translators: %s: Plugin name and version.
+msgctxt "plugin"
+msgid "Update %s now"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:235
+#: admin/partials/afrsm-pro-get-started-page.php:240
+msgctxt "plugin"
+msgid "Update Free Plugin"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:250
+msgctxt "plugin"
+msgid "Active"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:254
+#: admin/partials/afrsm-pro-get-started-page.php:285
+msgctxt "plugin"
+msgid "Activate"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:256
+#. translators: %s: Plugin name.
+msgctxt "plugin"
+msgid "Activate %s"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:267
+#: admin/partials/afrsm-pro-get-started-page.php:285
+msgctxt "plugin"
+msgid "Network Activate"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:269
+#. translators: %s: Plugin name.
+msgctxt "plugin"
+msgid "Network Activate %s"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:291
+msgctxt "plugin"
+msgid "Installed"
+msgstr ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:340
+#. translators: %s: Number of millions.
+msgctxt "Active plugin installations"
+msgid "%s+ Million"
+msgid_plural "%s+ Millions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/partials/afrsm-pro-get-started-page.php:344
+msgctxt "Active plugin installations"
+msgid "Less Than 10"
+msgstr ""

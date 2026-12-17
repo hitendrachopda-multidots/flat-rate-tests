@@ -1,0 +1,43 @@
+
+FILE: ...commerce/admin/class-advanced-flat-rate-shipping-for-woocommerce-admin.php
+--------------------------------------------------------------------------------
+FOUND 4 ERRORS AFFECTING 4 LINES
+--------------------------------------------------------------------------------
+  6020 | ERROR | Setting `posts_per_page` to `-1` disables pagination and is
+       |       | prohibited in VIP context.
+  6091 | ERROR | Setting `posts_per_page` to `-1` disables pagination and is
+       |       | prohibited in VIP context.
+  8693 | ERROR | Setting `posts_per_page` to `-1` disables pagination and is
+       |       | prohibited in VIP context.
+ 11366 | ERROR | Setting `posts_per_page` to `-1` disables pagination and is
+       |       | prohibited in VIP context.
+--------------------------------------------------------------------------------
+
+
+FILE: ...ipping-for-woocommerce/admin/list-tables/class-wc-flat-rate-rule-table.php
+--------------------------------------------------------------------------------
+FOUND 1 ERROR AFFECTING 1 LINE
+--------------------------------------------------------------------------------
+ 751 | ERROR | Setting `posts_per_page` to `-1` disables pagination and is
+     |       | prohibited in VIP context.
+--------------------------------------------------------------------------------
+
+
+FILE: ...woocommerce/includes/class-advanced-flat-rate-shipping-for-woocommerce.php
+--------------------------------------------------------------------------------
+FOUND 1 ERROR AFFECTING 1 LINE
+--------------------------------------------------------------------------------
+ 567 | ERROR | Setting `posts_per_page` to `-1` disables pagination and is
+     |       | prohibited in VIP context.
+--------------------------------------------------------------------------------
+
+
+FILE: ...mmerce/public/class-advanced-flat-rate-shipping-for-woocommerce-public.php
+--------------------------------------------------------------------------------
+FOUND 1 ERROR AFFECTING 1 LINE
+--------------------------------------------------------------------------------
+ 756 | ERROR | Setting `posts_per_page` to `-1` disables pagination and is
+     |       | prohibited in VIP context.
+--------------------------------------------------------------------------------
+
+
