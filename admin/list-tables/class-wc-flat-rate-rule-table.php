@@ -718,14 +718,44 @@ if ( ! class_exists( 'WC_Advanced_Flat_Rate_Shipping_Table' ) ) {
             global $afrsfwpa;
 			$defaults = array(
 				'post_status'       => 'any',
-				'posts_per_page'    => - 1,
+				'posts_per_page'    => 100,
 				'offset'            => 0,
                 'orderby'           => 'menu_order',
                 'order'             => 'DESC',
 			);
 
+			$afrsm_fetch_all = ! is_array( $args ) || ! isset( $args['posts_per_page'] );
+
 			$args = wp_parse_args( $args, $defaults );
 			$args['post_type'] = self::post_type;
+
+			if ( $afrsm_fetch_all ) {
+				// No limit was requested, so fetch all matching posts in batches of 100.
+				$afrsm_batch_order      = isset( $args['order'] ) ? $args['order'] : 'DESC';
+				$args['orderby']        = array(
+					'menu_order' => $afrsm_batch_order,
+					'ID'         => $afrsm_batch_order,
+				);
+				$posts                  = array();
+				$afrsm_batch_offset     = isset( $args['offset'] ) ? (int) $args['offset'] : 0;
+				do {
+					$args['offset'] = $afrsm_batch_offset;
+
+					$wc_afrsm_query    = new WP_Query( $args );
+					$afrsm_batch_items = $wc_afrsm_query->query( $args );
+
+					self::$afrsm_found_items = $wc_afrsm_query->found_posts;
+
+					if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+						break;
+					}
+
+					$posts               = array_merge( $posts, $afrsm_batch_items );
+					$afrsm_batch_offset += 100;
+				} while ( 100 === count( $afrsm_batch_items ) );
+
+				return $posts;
+			}
 
 			$wc_afrsm_query = new WP_Query( $args );
 
@@ -748,7 +778,7 @@ if ( ! class_exists( 'WC_Advanced_Flat_Rate_Shipping_Table' ) ) {
 		public static function afrsm_active_find( $args = '' ) {
 			$defaults = array(
 				'post_status'    => 'publish',
-				'posts_per_page' => -1,
+				'posts_per_page' => 1,
 			);
 
 			$args = wp_parse_args( $args, $defaults );

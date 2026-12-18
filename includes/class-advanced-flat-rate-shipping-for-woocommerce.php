@@ -564,14 +564,28 @@ if( !class_exists( 'Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro' ) ) {
             $query_args = array(
                 'post_type'      => 'wc_afrsm',
                 'post_status'    => array( 'publish', 'draft' ),
-                'posts_per_page' => -1,
+                'posts_per_page' => 100,
                 'orderby'        => array( 
-                    'menu_order' => 'ASC' // we want reverse order to priority the latest created shipping method
+                    'menu_order' => 'ASC', // we want reverse order to priority the latest created shipping method
+                    'ID'         => 'ASC',
                 ),
-                'fields' 		 => 'ids'
+                'fields' 		 => 'ids',
+                'no_found_rows'  => true,
             );
-            $post_list = new WP_Query( $query_args );
-            $shipping_ids = $post_list->posts;
+            // Fetch all matching records in batches of 100 to avoid no-limit queries.
+            $shipping_ids = array();
+            $afrsm_batch_page = 1;
+            do {
+                $query_args['paged'] = $afrsm_batch_page;
+
+                $afrsm_batch_items = ( new WP_Query( $query_args ) )->posts;
+                if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+                    break;
+                }
+
+                $shipping_ids = array_merge( $shipping_ids, $afrsm_batch_items );
+                $afrsm_batch_page++;
+            } while ( 100 === count( $afrsm_batch_items ) );
 
             foreach( $shipping_ids as $index => $shipping_id ) {
 
