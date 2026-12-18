@@ -923,7 +923,7 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 			add_menu_page( 'Dotstore Plugins', __( 'Dotstore Plugins', 'advanced-flat-rate-shipping-for-woocommerce' ), 'null', 'dots_store', array(
 				$this,
 				'dot_store_menu_page',
-			), 'dashicons-marker', 25 );
+			), 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PHBhdGggZmlsbD0iYmxhY2siIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEwIDJhOCA4IDAgMSAwIDAgMTYgOCA4IDAgMCAwIDAtMTZ6bTAgMi41YTUuNSA1LjUgMCAxIDEgMCAxMSA1LjUgNS41IDAgMCAxIDAtMTF6Ii8+PGNpcmNsZSBmaWxsPSJibGFjayIgY3g9IjEwIiBjeT0iMTAiIHI9IjMiLz48L3N2Zz4=', 25 );
 		}
         $afrsm_rule_list_hook = add_submenu_page( 'dots_store', AFRSM_PRO_PLUGIN_NAME, AFRSM_PRO_PLUGIN_NAME, 'manage_options', 'afrsm-pro-list', array(
             $this,

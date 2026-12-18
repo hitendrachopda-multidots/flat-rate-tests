@@ -463,6 +463,7 @@ Automatic updates should work great for you.  As always, though, we recommend ba
 == Changelog ==
 = 4.5.4 - 18-12-2026 =
 * [Enhancement] Version update to 4.5.4
+* [Bug Fix] Fixed the Dotstore Plugins admin menu icon display in WordPress 7.2
 * [Enhancement] Fully compatible with WooCommerce 11.4.x
 * [Enhancement] Fully compatible with WordPress 7.2
 
