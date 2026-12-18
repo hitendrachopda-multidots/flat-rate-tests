@@ -2,13 +2,13 @@
 Contributors: dots, jaydeep-rami, nishitlangaliya, chiragpatel, kakshak, jariwalasagar
 Tags: flexible shipping, woocommerce shipping, conditional shipping, Shipping, table rate, Flat rate shipping, table rate shipping
 Requires at least: 5.0
-Tested up to: 7.1.5
-Stable tag: 4.5.3
+Tested up to: 7.2
+Stable tag: 4.5.4
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 WC requires at least: 3.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 Copyright: (c) 2015-2025 Thedotstore all rights reserved (support@thedotstore.com)
 
 Create flexible flat rate shipping methods with custom rules i.e. for specific products or countries where the products will be shipped to.
@@ -462,6 +462,11 @@ With strategic flat rate shipping options that match your business needs, the pl
 Automatic updates should work great for you.  As always, though, we recommend backing up your site prior to making any updates just to be sure nothing goes wrong.
 
 == Changelog ==
+= 4.5.4 - 18-12-2026 =
+* [Bug Fix] Fixed the Dotstore Plugins admin menu icon display in WordPress 7.2
+* [Enhancement] Fully compatible with WooCommerce 11.4.x
+* [Enhancement] Fully compatible with WordPress 7.2
+
 = 4.5.3 - 11-12-2026 =
 * [Enhancement] Version update to 4.5.3
 

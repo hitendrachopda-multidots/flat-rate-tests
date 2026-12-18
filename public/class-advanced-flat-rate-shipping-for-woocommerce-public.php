@@ -759,12 +759,29 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Public {
 		$args = array(
 			'post_type'      => 'wc_afrsm',
 			'post_status'    => array( 'publish', 'draft' ),
-			'posts_per_page' => -1,
-			'orderby'        => 'menu_order',
+			'posts_per_page' => 100,
+			'orderby'        => array(
+				'menu_order' => 'ASC',
+				'ID'         => 'ASC',
+			),
 			'order'          => 'ASC',
+			'no_found_rows'  => true,
 		);
 
-		$shipping_methods = get_posts( $args );
+		// Fetch all matching records in batches of 100 to avoid no-limit queries.
+		$shipping_methods = array();
+		$afrsm_batch_page = 1;
+		do {
+			$args['paged'] = $afrsm_batch_page;
+
+			$afrsm_batch_items = get_posts( $args );
+			if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+				break;
+			}
+
+			$shipping_methods = array_merge( $shipping_methods, $afrsm_batch_items );
+			$afrsm_batch_page++;
+		} while ( 100 === count( $afrsm_batch_items ) );
 
 		if ( ! empty( $shipping_methods ) ) {
 			foreach ( $shipping_methods as $shipping_method ) {

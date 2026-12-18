@@ -923,7 +923,7 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 			add_menu_page( 'Dotstore Plugins', __( 'Dotstore Plugins', 'advanced-flat-rate-shipping-for-woocommerce' ), 'null', 'dots_store', array(
 				$this,
 				'dot_store_menu_page',
-			), 'dashicons-marker', 25 );
+			), 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PHBhdGggZmlsbD0iYmxhY2siIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEwIDJhOCA4IDAgMSAwIDAgMTYgOCA4IDAgMCAwIDAtMTZ6bTAgMi41YTUuNSA1LjUgMCAxIDEgMCAxMSA1LjUgNS41IDAgMCAxIDAtMTF6Ii8+PGNpcmNsZSBmaWxsPSJibGFjayIgY3g9IjEwIiBjeT0iMTAiIHI9IjMiLz48L3N2Zz4=', 25 );
 		}
         $afrsm_rule_list_hook = add_submenu_page( 'dots_store', AFRSM_PRO_PLUGIN_NAME, AFRSM_PRO_PLUGIN_NAME, 'manage_options', 'afrsm-pro-list', array(
             $this,
@@ -5768,7 +5768,7 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 				$postcode_ranges = new WP_Query( array(
 					'post_type'      => 'wc_afrsm_zone',
 					'post_status'    => 'publish',
-					'posts_per_page' => - 1,
+					'posts_per_page' => 1,
 					'post__in'       => array( $available_zone_id ),
 				) );
 				$location_code   = array();
@@ -6030,13 +6030,29 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
         $query_args = array(
 			'post_type'      => $post_type,
 			'post_status'    => array( 'publish', 'draft' ),
-			'posts_per_page' => -1,
-			'orderby'        => 'menu_order',
+			'posts_per_page' => 100,
+			'orderby'        => array(
+				'menu_order' => 'ASC',
+				'ID'         => 'ASC',
+			),
             'order'          => 'ASC',
-			'fields' 		 => 'ids'
+			'fields' 		 => 'ids',
+			'no_found_rows'  => true,
 		);
-		$post_list = new WP_Query( $query_args );
-		$objects_ids = $post_list->posts; 
+		// Fetch all matching records in batches of 100 to avoid no-limit queries.
+		$objects_ids = array();
+		$afrsm_batch_page = 1;
+		do {
+			$query_args['paged'] = $afrsm_batch_page;
+
+			$afrsm_batch_items = ( new WP_Query( $query_args ) )->posts;
+			if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+				break;
+			}
+
+			$objects_ids = array_merge( $objects_ids, $afrsm_batch_items );
+			$afrsm_batch_page++;
+		} while ( 100 === count( $afrsm_batch_items ) );
 
         //Every time reverse array because we need to show first with higher menu_order
         $objects_ids = array_reverse($objects_ids);
@@ -6101,14 +6117,28 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
             $query_args = array(
                 'post_type'      => $post_type,
                 'post_status'    => array( 'publish', 'draft' ),
-                'posts_per_page' => -1,
+                'posts_per_page' => 100,
                 'orderby'        => array( 
-                    'post_date' => 'ASC' // we want reverse order to priority the latest created shipping method
+                    'post_date' => 'ASC', // we want reverse order to priority the latest created shipping method
+                    'ID'        => 'ASC',
                 ),
-                'fields' 		 => 'ids'
+                'fields' 		 => 'ids',
+                'no_found_rows'  => true,
             );
-            $post_list = new WP_Query( $query_args );
-            $shipping_ids = $post_list->posts;
+            // Fetch all matching records in batches of 100 to avoid no-limit queries.
+            $shipping_ids = array();
+            $afrsm_batch_page = 1;
+            do {
+                $query_args['paged'] = $afrsm_batch_page;
+
+                $afrsm_batch_items = ( new WP_Query( $query_args ) )->posts;
+                if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+                    break;
+                }
+
+                $shipping_ids = array_merge( $shipping_ids, $afrsm_batch_items );
+                $afrsm_batch_page++;
+            } while ( 100 === count( $afrsm_batch_items ) );
         }
 
         afrsm()->afrsm_log( '*** Sync Started ***', 'info' );
@@ -6469,12 +6499,26 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 		}
 
 		// Plugin's custom zones
-		$get_all_zones  = new WP_Query( array(
+		$get_all_zones_args = array(
 			'post_type'      => 'wc_afrsm_zone',
 			'post_status'    => 'publish',
-			'posts_per_page' => - 1,
-		) );
-		$get_zones_data = $get_all_zones->posts;
+			'posts_per_page' => 100,
+			'no_found_rows'  => true,
+		);
+		// Fetch all matching records in batches of 100 to avoid no-limit queries.
+		$get_zones_data = array();
+		$afrsm_batch_page = 1;
+		do {
+			$get_all_zones_args['paged'] = $afrsm_batch_page;
+
+			$afrsm_batch_items = ( new WP_Query( $get_all_zones_args ) )->posts;
+			if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+				break;
+			}
+
+			$get_zones_data = array_merge( $get_zones_data, $afrsm_batch_items );
+			$afrsm_batch_page++;
+		} while ( 100 === count( $afrsm_batch_items ) );
 		
 		if ( isset( $get_zones_data ) && ! empty( $get_zones_data ) ) {
 			foreach ( $get_zones_data as $get_all_zone ) {
@@ -6673,7 +6717,6 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 			'orderby'        => $orderby,
 			'hierarchical'   => $hierarchical,
 			'hide_empty'     => $empty,
-			'posts_per_page' => - 1,
 		);
 		$get_all_categories   = get_categories( $args );
 		$html                 = '';
@@ -6738,7 +6781,6 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 			'orderby'        => $orderby,
 			'hierarchical'   => $hierarchical,
 			'hide_empty'     => $empty,
-			'posts_per_page' => - 1,
 		);
 		$get_all_tags   = get_tags( $args );
 		$html                 = '';
@@ -6931,7 +6973,6 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 			'orderby'        => $orderby,
 			'hierarchical'   => $hierarchical,
 			'hide_empty'     => $empty,
-			'posts_per_page' => - 1,
 		);
 		$get_all_categories = get_categories( $args );
 		$html               = '<select rel-id="' . esc_attr( $count ) . '" name="fees[product_fees_conditions_values][value_' . esc_attr( $count ) . '][]" class="afrsm_select product_fees_conditions_values multiselect2 product_fees_conditions_values_cat_product" multiple="multiple">';
@@ -6991,7 +7032,6 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 			'orderby'          => $orderby,
 			'hierarchical'     => $hierarchical,
 			'hide_empty'       => $empty,
-			'posts_per_page'   => - 1,
 			'suppress_filters' => false,
 		);
 		$get_all_tags = get_categories( $args );
@@ -7195,14 +7235,29 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 	 */
 	public function afrsm_pro_get_coupon_list__premium_only( $count = '', $selected = array(), $json = false ) {
 		$filter_coupon_list = [];
-		$get_all_coupon     = new WP_Query( array(
+		$get_all_coupon_args = array(
 			'post_type'      => 'shop_coupon',
 			'post_status'    => 'publish',
-			'posts_per_page' => - 1,
-		) );
+			'posts_per_page' => 100,
+			'no_found_rows'  => true,
+		);
+		// Fetch all matching records in batches of 100 to avoid no-limit queries.
+		$get_all_coupons = array();
+		$afrsm_batch_page = 1;
+		do {
+			$get_all_coupon_args['paged'] = $afrsm_batch_page;
+
+			$afrsm_batch_items = ( new WP_Query( $get_all_coupon_args ) )->posts;
+			if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+				break;
+			}
+
+			$get_all_coupons = array_merge( $get_all_coupons, $afrsm_batch_items );
+			$afrsm_batch_page++;
+		} while ( 100 === count( $afrsm_batch_items ) );
 		$html               = '<select rel-id="' . esc_attr( $count ) . '" name="fees[product_fees_conditions_values][value_' . esc_attr( $count ) . '][]" class="afrsm_select product_fees_conditions_values multiselect2 product_fees_conditions_values_coupon" multiple="multiple">';
-		if ( isset( $get_all_coupon->posts ) && ! empty( $get_all_coupon->posts ) ) {
-			foreach ( $get_all_coupon->posts as $get_all_coupon ) {
+		if ( isset( $get_all_coupons ) && ! empty( $get_all_coupons ) ) {
+			foreach ( $get_all_coupons as $get_all_coupon ) {
 				$selected                                  = is_array( $selected ) ? array_map( 'intval', $selected ) : [];
 				$selectedVal                               = is_array( $selected ) && ! empty( $selected ) && in_array( $get_all_coupon->ID, $selected, true ) ? 'selected=selected' : '';
 				$html                                      .= '<option value="' . esc_attr( $get_all_coupon->ID ) . '" ' . esc_attr( $selectedVal ) . '>' . esc_html( $get_all_coupon->post_title ) . '</option>';
@@ -7622,13 +7677,13 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 		$shipping_method_args = array(
 			'post_type'      => self::afrsm_shipping_post_type,
 			'post_status'    => array( 'publish', 'draft' ),
-			'posts_per_page' => - 1,
+			'posts_per_page' => 1,
 			'orderby'        => 'ID',
 			'order'          => 'DESC',
+			'fields'         => 'ids',
 		);
-		$sm_post_query        = new WP_Query( $shipping_method_args );
-		$shipping_method_list = $sm_post_query->posts;
-		return count( $shipping_method_list );
+		$sm_post_query = new WP_Query( $shipping_method_args );
+		return (int) $sm_post_query->found_posts;
 	}
 	/**
 	 * Save shipping method
@@ -8710,16 +8765,32 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 	public static function afrsm_pro_get_shipping_method( $args ) {
 		$sm_args = array(
 			'post_type'        => self::afrsm_shipping_post_type,
-			'posts_per_page'   => -1,
-			'orderby'          => 'menu_order',
+			'posts_per_page'   => 100,
+			'orderby'          => array(
+				'menu_order' => 'ASC',
+				'ID'         => 'ASC',
+			),
 			'order'            => 'ASC',
 			'suppress_filters' => false,
+			'no_found_rows'    => true,
 		);
 		if ( 'not_list' === $args ) {
 			$sm_args['post_status'] = 'publish';
 		}
-		$get_all_shipping = new WP_Query( $sm_args );
-		$get_all_shipping = $get_all_shipping->get_posts();
+		// Fetch all matching records in batches of 100 to avoid no-limit queries.
+		$get_all_shipping = array();
+		$afrsm_batch_page = 1;
+		do {
+			$sm_args['paged'] = $afrsm_batch_page;
+
+			$afrsm_batch_items = ( new WP_Query( $sm_args ) )->get_posts();
+			if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+				break;
+			}
+
+			$get_all_shipping = array_merge( $get_all_shipping, $afrsm_batch_items );
+			$afrsm_batch_page++;
+		} while ( 100 === count( $afrsm_batch_items ) );
 		return $get_all_shipping;
 	}
 	/**
@@ -9185,12 +9256,28 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 			$get_all_fees_args  = array(
 				'post_type'      => self::afrsm_shipping_post_type,
 				'order'          => 'DESC',
-				'posts_per_page' => - 1,
-				'orderby'        => 'menu_order',
+				'posts_per_page' => 100,
+				'orderby'        => array(
+					'menu_order' => 'DESC',
+					'ID'         => 'DESC',
+				),
+				'no_found_rows'  => true,
 			);
-			$get_all_fees_query = new WP_Query( $get_all_fees_args );
-			$get_all_fees       = $get_all_fees_query->get_posts();
-			$get_all_fees_count = $get_all_fees_query->found_posts;
+			// Fetch all matching records in batches of 100 to avoid no-limit queries.
+			$get_all_fees = array();
+			$afrsm_batch_page = 1;
+			do {
+				$get_all_fees_args['paged'] = $afrsm_batch_page;
+
+				$afrsm_batch_items = ( new WP_Query( $get_all_fees_args ) )->get_posts();
+				if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+					break;
+				}
+
+				$get_all_fees = array_merge( $get_all_fees, $afrsm_batch_items );
+				$afrsm_batch_page++;
+			} while ( 100 === count( $afrsm_batch_items ) );
+			$get_all_fees_count = count( $get_all_fees );
             
 			$fees_data = array();
             $csv_data = array();
@@ -10183,12 +10270,25 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 		$get_all_fees_args  = array(
 			'post_type'      => self::afrsm_zone_post_type,
 			'order'          => 'DESC',
-			'posts_per_page' => - 1,
+			'posts_per_page' => 100,
 			'orderby'        => 'ID',
+			'no_found_rows'  => true,
 		);
-		$get_all_fees_query = new WP_Query( $get_all_fees_args );
-		$get_all_fees       = $get_all_fees_query->get_posts();
-		$get_all_fees_count = $get_all_fees_query->found_posts;
+		// Fetch all matching records in batches of 100 to avoid no-limit queries.
+		$get_all_fees = array();
+		$afrsm_batch_page = 1;
+		do {
+			$get_all_fees_args['paged'] = $afrsm_batch_page;
+
+			$afrsm_batch_items = ( new WP_Query( $get_all_fees_args ) )->get_posts();
+			if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+				break;
+			}
+
+			$get_all_fees = array_merge( $get_all_fees, $afrsm_batch_items );
+			$afrsm_batch_page++;
+		} while ( 100 === count( $afrsm_batch_items ) );
+		$get_all_fees_count = count( $get_all_fees );
 		$fees_data          = array();
 		if ( $get_all_fees_count > 0 ) {
 			foreach ( $get_all_fees as $fees ) {
@@ -11386,7 +11486,7 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 		if ( ! empty( $current_page ) && 'afrsm-pro-list' === $current_page ) {
 			$rules_args = array(
 				'post_type'         => self::afrsm_shipping_post_type,
-				'posts_per_page'    => -1,
+				'posts_per_page'    => 1,
 				'orderby'           => 'menu_order',
 				'order'             => 'ASC',
 				'post_status'       => 'any',
@@ -11395,7 +11495,7 @@ class Advanced_Flat_Rate_Shipping_For_WooCommerce_Pro_Admin {
 
 			$get_all_rules = new WP_Query( $rules_args );
 	        if ( ! empty( $get_all_rules->posts ) && is_array( $get_all_rules->posts ) ) {
-	        	update_option( 'afrsm_limited_allowed_rules', count( $get_all_rules->posts ) );
+	        	update_option( 'afrsm_limited_allowed_rules', (int) $get_all_rules->found_posts );
 	        } else {
 	        	delete_option( 'afrsm_limited_allowed_rules' );
 	        }

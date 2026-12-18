@@ -4,7 +4,7 @@
  * Plugin Name:         Flat Rate Shipping Method for WooCommerce Current
  * Plugin URI:          https://www.thedotstore.com/advanced-flat-rate-shipping-method-for-woocommerce
  * Description:         Using Advanced Flat Rate Shipping plugin, you can create multiple flat rate shipping methods. Using this plugin you can configure different parameters on which a particular Flat Rate Shipping method becomes available to the customers at the time of checkout.
- * Version:             4.5.3
+ * Version:             4.5.4
  * Author:              theDotstore
  * Author URI:          https://www.thedotstore.com/
  * License:             GPL-3.0+
@@ -16,8 +16,8 @@
  * @fs_premium_only /admin/partials/afrsm-forceall-shipping-method.php, /dotstore-analytics
  *
  * WC requires at least: 3.0
- * WP tested up to:     7.1.5
- * WC tested up to:     11.3.1
+ * WP tested up to:     7.2
+ * WC tested up to:     11.4.1
  * Requires PHP:        7.2
  * Requires at least:   5.0
  */
@@ -83,7 +83,7 @@ if ( function_exists( 'afrsfw_fs' ) ) {
     }
 }
 if ( !defined( 'AFRSM_PRO_PLUGIN_VERSION' ) ) {
-    define( 'AFRSM_PRO_PLUGIN_VERSION', 'v4.5.3' );
+    define( 'AFRSM_PRO_PLUGIN_VERSION', 'v4.5.4' );
 }
 if ( !defined( 'AFRSM_PRO_PLUGIN_BASENAME' ) ) {
     define( 'AFRSM_PRO_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );

@@ -90,14 +90,14 @@
 				$zone_args       = array(
 					'post_type'      => 'wc_afrsm_zone',
 					'post_status'    => array( 'publish', 'draft' ),
-					'posts_per_page' => - 1,
+					'posts_per_page' => 1,
 					'orderby'        => 'ID',
 					'order'          => 'DESC',
+					'fields'         => 'ids',
 				);
 				$zone_post_query = new WP_Query( $zone_args );
-				$zone_list       = $zone_post_query->posts;
-				
-				return count( $zone_list );
+
+				return (int) $zone_post_query->found_posts;
 			}
 			
 			/**

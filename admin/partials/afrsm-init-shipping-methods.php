@@ -2351,16 +2351,33 @@ class AFRSM_Shipping_Method extends WC_Shipping_Method {
 		$matched_methods  = array();
 		$sm_args          = array(
 			'post_type'        	=> 'wc_afrsm',
-			'posts_per_page'   	=> - 1,
-			'orderby'          	=> 'menu_order',
+			'posts_per_page'   	=> 100,
+			'orderby'          	=> array(
+				'menu_order' => 'DESC',
+				'ID'         => 'DESC',
+			),
 			'order'            	=> 'DESC',
 			'suppress_filters' 	=> false,
 			'post_status'	   	=> 'publish',
 			'fields'		   	=> 'ids'
 		);
-		$get_all_shipping = new WP_Query( $sm_args );
-		if ( !empty($get_all_shipping->posts) ) {
-            foreach ( $get_all_shipping->posts as $sid ) {
+		$sm_args['no_found_rows'] = true;
+		// Fetch all matching records in batches of 100 to avoid no-limit queries.
+		$afrsm_shipping_ids = array();
+		$afrsm_batch_page = 1;
+		do {
+			$sm_args['paged'] = $afrsm_batch_page;
+
+			$afrsm_batch_items = ( new WP_Query( $sm_args ) )->posts;
+			if ( empty( $afrsm_batch_items ) || ! is_array( $afrsm_batch_items ) ) {
+				break;
+			}
+
+			$afrsm_shipping_ids = array_merge( $afrsm_shipping_ids, $afrsm_batch_items );
+			$afrsm_batch_page++;
+		} while ( 100 === count( $afrsm_batch_items ) );
+		if ( ! empty( $afrsm_shipping_ids ) ) {
+            foreach ( $afrsm_shipping_ids as $sid ) {
 				if ( ! empty( $sitepress ) ) {
 					$sm_post_id = apply_filters( 'wpml_object_id', $sid, 'wc_afrsm', true, $default_lang );
 				} else {

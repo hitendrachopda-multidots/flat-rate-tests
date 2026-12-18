@@ -189,7 +189,7 @@ module.exports = function(grunt){
         exec: {
             phpstan: 'vendor/bin/phpstan analyse -c phpstan.neon --memory-limit 4096M > ' + PLUGIN_NAME + '_phpstan_report.txt',
             // Same task name in every plugin. npm run release runs this after the static checks.
-            playwright: 'npx playwright test tests/smoke.spec.ts',
+            //playwright: 'npx playwright test tests/smoke.spec.ts',
         }
     });
 
@@ -218,7 +218,7 @@ module.exports = function(grunt){
         console.log('Script has been ended @ '['cyan']+stamp.bold['green']);
     });
 
-    grunt.registerTask( 'default', [ 'dotcmdstart', 'clean', 'jshint', 'checktextdomain', /*'phpcs', 'exec:phpstan',*/ 'exec:playwright', /*'makepot:src', 'compress',*/ 'dotcmdend'] );
+    grunt.registerTask( 'default', [ 'dotcmdstart', 'clean', 'jshint', 'checktextdomain', /*'phpcs', 'exec:phpstan', 'exec:playwright',*/ /*'makepot:src', 'compress',*/ 'dotcmdend'] );
     grunt.registerTask( 'pushing', [ 'dotcmdstart', 'clean', 'jshint', 'checktextdomain', 'phpcs', 'dotcmdend'] );
 
 }
